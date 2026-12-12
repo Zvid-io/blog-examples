@@ -4,7 +4,7 @@ import { run } from './render.js';
 const mode = process.argv[2];
 try {
   if (existsSync('.env')) process.loadEnvFile('.env');
-  const input = mode === 'resume' ? undefined : JSON.parse(readFileSync('data/release.json', 'utf8'));
+  const input = mode === 'resume' ? undefined : JSON.parse(readFileSync('data/product.json', 'utf8'));
   await run(mode, { key: process.env.ZVID_API_KEY, input });
 } catch (error) {
   console.error(error.message);

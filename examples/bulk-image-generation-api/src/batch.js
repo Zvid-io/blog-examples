@@ -82,7 +82,7 @@ export async function run({
   let submission;
   let items;
   if (mode === 'resume') {
-    // Keep the original row order even if the user has edited events.json.
+    // Keep the original row order even if the user has edited products.json.
     items = buildBatch(JSON.parse(await readFile(attempt, 'utf8'))).items;
     submission = JSON.parse(await readFile(receipt, 'utf8'));
   } else {

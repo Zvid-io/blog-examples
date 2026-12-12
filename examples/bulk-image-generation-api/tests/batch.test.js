@@ -6,11 +6,11 @@ import test from 'node:test';
 import { apiClient, renderPath, run, validatePath } from '../src/batch.js';
 import { buildBatch, payload } from '../src/design.js';
 
-const rows = JSON.parse(await readFile(new URL('../data/events.json', import.meta.url)));
+const rows = JSON.parse(await readFile(new URL('../data/products.json', import.meta.url)));
 const valid = { valid: true, payload, warnings: [], creditsRequired: 1 };
 const receipt = {
   bulkId: 'demo',
-  jobs: rows.map(({ id }, index) => ({ index, jobId: id + '-job' }))
+  jobs: rows.map(({ sku }, index) => ({ index, jobId: sku + '-job' }))
 };
 const jobs = receipt.jobs.map(({ jobId }) => ({
   id: jobId, status: 'completed', outputUrl: 'https://example.com/' + jobId
@@ -41,29 +41,44 @@ async function fixture(t, overrides = {}) {
   };
 }
 
-test('one shared PNG design with row-specific values and a hard sample limit', () => {
+test('one shared PNG design with row-specific products and a hard sample limit', () => {
   const batch = buildBatch(rows);
   assert.equal(batch.payload.type, 'image');
-  assert.match(batch.payload.visuals[0].svg, /{{title}}/);
-  assert.equal(batch.items[1].variables.title, 'Ink Flow');
+  assert.match(batch.payload.visuals[0].svg, /{{firstLine}}/);
+  assert.equal(batch.payload.visuals[1].src, '{{photo}}');
+  assert.equal(batch.items[1].variables.firstLine, 'Gentle');
+  assert.equal(batch.items[1].variables.lastLine, 'Cleanser');
+  assert.equal(batch.items[1].variables.photo, rows[1].photo);
+  assert.equal(batch.items[1].variables.price, '$18');
+  assert.equal(batch.items[1].name, 'CL-102');
   assert.throws(() => buildBatch([...rows, rows[0]]), /three/);
   assert.throws(() => buildBatch([rows[0], rows[0]]), /unique/);
-  assert.throws(() => buildBatch([{ ...rows[0], title: '<svg>' }]), /Review/);
-  assert.throws(() => buildBatch([{ ...rows[0], id: '../x' }]), /unique/);
+  assert.throws(() => buildBatch([{ ...rows[0], name: '<svg>' }]), /Review/);
+  assert.throws(() => buildBatch([{ ...rows[0], sku: '../x' }]), /unique/);
+});
+
+test('rejects unsafe or malformed product fields before submitting', () => {
+  for (const patch of [
+    { photo: 'http://example.com/cream.png' }, { photo: 'file:///picture.png' },
+    { photo: 'https://example.com/private.png?token=123' }, { color: 'brown' },
+    { name: 'Oversized Cream Collection' }, { price: '18' }, { size: '100' }
+  ]) {
+    assert.throws(() => buildBatch([{ ...rows[0], ...patch }]), /CR-101/);
+  }
 });
 
 test('validation checks each row and makes no submission', async t => {
   const cfg = await fixture(t);
   await run({ ...cfg, mode: 'validate' });
   assert.deepEqual(cfg.calls.map(c => c.path), rows.map(() => validatePath));
-  assert.equal(cfg.calls[1].body.variables.date, '13 MAR');
+  assert.equal(cfg.calls[1].body.variables.sku, 'CL-102');
   assert.deepEqual(await readdir(cfg.out), []);
 });
 
 test('warnings or an unexpected quote prevent a paid request', async t => {
   for (const change of [{ creditsRequired: 2 }, { warnings: ['Check layout'] }, { valid: false }]) {
     const cfg = await fixture(t, { validation: { ...valid, ...change } });
-    await assert.rejects(run(cfg), /type:/);
+    await assert.rejects(run(cfg), /CR-101:/);
     assert.equal(cfg.calls.length, 1);
   }
 });
@@ -72,7 +87,7 @@ test('out-of-order results map to original names and a duplicate submit stops', 
   const cfg = await fixture(t);
   await run(cfg);
   for (const row of rows) {
-    assert.ok((await readFile(join(cfg.out, row.id + '.png'))).includes(row.id + '-job'));
+    assert.ok((await readFile(join(cfg.out, row.sku + '.png'))).includes(row.sku + '-job'));
   }
   await assert.rejects(run(cfg), /Existing attempt/);
   assert.equal(cfg.calls.filter(c => c.path === renderPath).length, 1);
@@ -80,11 +95,11 @@ test('out-of-order results map to original names and a duplicate submit stops', 
 
 test('rejected rows and failed jobs leave successful files intact', async t => {
   const cfg = await fixture(t, {
-    receipt: { ...receipt, jobs: [receipt.jobs[0], receipt.jobs[2]], errors: [{ item: 1, error: 'date' }] },
-    jobs: [jobs[0], { id: 'type-job', status: 'failed' }]
+    receipt: { ...receipt, jobs: [receipt.jobs[0], receipt.jobs[2]], errors: [{ item: 1, error: 'price' }] },
+    jobs: [jobs[0], { id: 'CR-101-job', status: 'failed' }]
   });
-  await assert.rejects(run(cfg), /ink: rejected, date\ntype: failed/);
-  assert.deepEqual(await readdir(cfg.out), ['attempt.json', 'paper.png', 'receipt.json']);
+  await assert.rejects(run(cfg), /CL-102: rejected, price\nCR-101: failed/);
+  assert.deepEqual((await readdir(cfg.out)).sort(), ['BL-103.png', 'attempt.json', 'receipt.json']);
 });
 
 test('resume uses the saved order and downloads only missing files', async t => {

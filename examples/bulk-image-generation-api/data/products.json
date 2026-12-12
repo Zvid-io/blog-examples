@@ -1,0 +1,26 @@
+[
+  {
+    "sku": "CR-101",
+    "name": "Daily Face Cream",
+    "price": "$24",
+    "size": "50 ml",
+    "color": "#EBD9BB",
+    "photo": "https://cdn.zvid.io/blog/csv-product-videos/41825cfba914/cream-jar.png"
+  },
+  {
+    "sku": "CL-102",
+    "name": "Gentle Cleanser",
+    "price": "$18",
+    "size": "150 ml",
+    "color": "#C8DECA",
+    "photo": "https://cdn.zvid.io/blog/csv-product-videos/f8204256840d/gentle-cleanser.png"
+  },
+  {
+    "sku": "BL-103",
+    "name": "Body Lotion",
+    "price": "$28",
+    "size": "250 ml",
+    "color": "#F5C5AB",
+    "photo": "https://cdn.zvid.io/blog/csv-product-videos/a60842d15400/body-lotion.png"
+  }
+]

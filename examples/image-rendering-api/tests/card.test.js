@@ -6,13 +6,13 @@ import { join } from 'node:path';
 import { buildRequest } from '../src/card.js';
 import { run } from '../src/render.js';
 
-const input = JSON.parse(await readFile(new URL('../data/release.json', import.meta.url), 'utf8'));
+const input = JSON.parse(await readFile(new URL('../data/product.json', import.meta.url), 'utf8'));
 const quote = { valid: true, creditsRequired: 1, warnings: [] };
 const png = Buffer.from('89504e470d0a1a0a', 'hex');
-const media = 'https://cdn.example.org/northstar.png';
+const media = 'https://cdn.example.org/product-card.png';
 
 async function setup(t, responses) {
-  const folder = await mkdtemp(join(tmpdir(), 'northstar-'));
+  const folder = await mkdtemp(join(tmpdir(), 'product-card-'));
   t.after(() => rm(folder, { recursive: true, force: true }));
   const calls = [];
   const fetcher = async (url, init) => {
@@ -34,12 +34,28 @@ test('fixed image dimensions, format rules and bounded input', () => {
     assert.equal(payload.height, 630);
     assert.equal(payload.outputFormat, format);
     assert.equal(payload.quality, format === 'png' ? undefined : 90);
-    assert.match(payload.visuals[0].html, /Offline maps<br>are here\./);
-    assert.match(payload.visuals[0].html, /RELEASE 4\.2/);
+    const [copy, picture] = payload.visuals;
+    assert.match(copy.html, />Studio One</);
+    assert.match(copy.html, />\$149</);
+    assert.equal(picture.src, input.photo);
+    assert.equal(picture.type, 'IMAGE');
+    assert.equal(copy.width + picture.width, 1200);
+    assert.equal(picture.height, 630);
+    assert.deepEqual(picture.cropParams, { x: 80, y: 555, width: 1120, height: 1120 });
   }
   assert.throws(() => buildRequest({ ...input, format: 'mp4' }));
-  assert.throws(() => buildRequest({ ...input, version: '<i>' }));
-  assert.throws(() => buildRequest({ ...input, feature: '<b>x</b>' }));
+  assert.throws(() => buildRequest({ ...input, name: '<b>x</b>' }));
+  for (const price of ['$149', 0, 10000, 1.5]) assert.throws(() => buildRequest({ ...input, price }));
+  for (const photo of ['photo.jpg', 'http://example.com/a.jpg', 'https://user@example.com/a.jpg']) {
+    assert.throws(() => buildRequest({ ...input, photo }));
+  }
+});
+
+test('changing the price updates the card without changing the photo', () => {
+  const { payload } = buildRequest({ ...input, price: 129 });
+  assert.match(payload.visuals[0].html, />\$129</);
+  assert.doesNotMatch(payload.visuals[0].html, /\$149/);
+  assert.equal(payload.visuals[1].src, input.photo);
 });
 
 test('default check only validates', async t => {
@@ -70,7 +86,7 @@ test('poll beyond 100% progress and keep the key off the image request', async t
   assert.equal(calls[3].headers['x-api-key'], 'test');
   assert.equal(calls[4].url, media);
   assert.equal(calls[4].headers, undefined);
-  assert.deepEqual(await readFile(join(folder, 'northstar.png')), png);
+  assert.deepEqual(await readFile(join(folder, 'product-card.png')), png);
 });
 
 test('resume an interrupted job from disk even after an input change', async t => {

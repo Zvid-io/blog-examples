@@ -88,10 +88,10 @@ export async function run(mode, { key, folder = 'out', input, fetcher = fetch,
     if (!image.ok) throw new Error(`Image download returned HTTP ${image.status}.`);
     const bytes = Buffer.from(await image.arrayBuffer());
     if (!formats[format](bytes)) throw new Error(`Download lacks the expected ${format} signature.`);
-    const target = file('northstar.' + format);
+    const target = file('product-card.' + format);
     await writeFile(target + '.part', bytes);
     await rename(target + '.part', target);
-    log(`Saved ${folder}/northstar.${format}`);
+    log(`Saved ${folder}/product-card.${format}`);
     return;
   }
   throw new Error('Polling timed out. Run npm run resume to check the same job.');

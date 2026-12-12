@@ -1,7 +1,7 @@
 {
   "id": "image-rendering-api",
-  "title": "Image Rendering API: Turn JSON into a PNG, JPG or WebP with Node.js",
-  "description": "Render one Northstar release card, save the job ID and download the finished 1200 × 630 image.",
+  "title": "Image rendering API",
+  "description": "Render a 1200 × 630 product card from a photo, product name and price. Save the job ID and download the finished image.",
   "articleUrl": "https://zvid.io/blog/developer-tutorials/image-rendering-api",
   "runtime": {
     "name": "Node.js",

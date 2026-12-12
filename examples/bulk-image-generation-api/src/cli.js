@@ -6,7 +6,7 @@ try {
   const api = apiClient(process.env.ZVID_API_KEY);
   const rows = mode === 'resume'
     ? undefined
-    : JSON.parse(await readFile('data/events.json', 'utf8'));
+    : JSON.parse(await readFile('data/products.json', 'utf8'));
   await run({ mode, rows, api });
 } catch (error) {
   console.error(error.message);

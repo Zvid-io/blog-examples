@@ -1,16 +1,16 @@
-// One SVG is shared by every item. Keep the placeholders for Zvid to resolve.
-const petals = Array.from({ length: 12 }, (_, i) =>
-  `<ellipse rx="244" ry="78" transform="rotate(${15 * i})"/>`
-).join('\n');
-
+// One design for every SKU. The transparent photo is a separate image layer.
 export const payload = {
   type: 'image',
-  name: 'Open Press workshops',
+  name: 'Skin care collection',
   width: 1200,
   height: 630,
   resolution: 'custom',
   outputFormat: 'png',
-  variables: { title: 'Type Play', date: '06 MAR', color: '#FA765D', angle: 15 },
+  variables: {
+    sku: 'CR-101', firstLine: 'Daily Face', lastLine: 'Cream', price: '$24',
+    size: '50 ml', color: '#EBD9BB',
+    photo: 'https://cdn.zvid.io/blog/csv-product-videos/41825cfba914/cream-jar.png'
+  },
   visuals: [{
     type: 'SVG',
     position: 'center-center',
@@ -18,48 +18,84 @@ export const payload = {
     height: 630,
     track: 0,
     svg: `<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
-      <rect width="1200" height="630" fill="#FFF9EC"/>
-      <g fill="#1A2D2B" font-family="Inter, sans-serif">
-        <circle cx="85" cy="83" r="22"/>
-        <circle cx="108" cy="83" r="22" fill="{{color}}"/>
-        <text x="150" y="96" font-size="36" font-weight="700" letter-spacing="1">Open Press</text>
-        <text x="65" y="250" font-size="24" font-weight="700" letter-spacing="6">WORKSHOP SERIES</text>
-        <text x="58" y="369" font-size="111" font-weight="700" letter-spacing="-5">{{title}}</text>
-        <line x1="65" y1="457" x2="570" y2="457" stroke="#1A2D2B" stroke-width="3"/>
-        <text x="65" y="539" font-size="43" font-weight="700">{{date}}</text>
-        <circle cx="281" cy="523" r="9" fill="{{color}}"/>
-        <text x="325" y="539" font-size="43">Studio 4</text>
-      </g>
-      <g transform="translate(884 315) rotate({{angle}})">
-        <circle r="261" fill="{{color}}"/>
-        <g stroke="#1A2D2B" stroke-width="6" fill="none">${petals}</g>
-        <circle r="78" fill="#1A2D2B"/>
-        <path fill="#FFF9EC" d="M0 -52 Q4 -4 52 0 Q4 4 0 52 Q-4 4 -52 0 Q-4 -4 0 -52Z"/>
-        <circle cx="213" cy="-150" r="40" fill="#FFF9EC" stroke="#1A2D2B" stroke-width="5"/>
-        <circle cx="213" cy="-150" r="12" fill="#1A2D2B"/>
+      <defs>
+        <linearGradient id="wash" x1="0%" y1="0%" x2="95%" y2="85%">
+          <stop offset="0%" stop-color="#FFFEF9"/>
+          <stop offset="100%" stop-color="{{color}}"/>
+        </linearGradient>
+        <radialGradient id="shade">
+          <stop offset="0%" stop-color="#392D1F" stop-opacity="0.32"/>
+          <stop offset="100%" stop-color="#392D1F" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <rect width="1200" height="630" fill="url(#wash)"/>
+      <circle cx="876" cy="315" r="268" fill="{{color}}"/>
+      <circle cx="876" cy="315" r="281" fill="none" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="2"/>
+      <ellipse cx="884" cy="566" rx="212" ry="24" fill="url(#shade)"/>
+      <g fill="#263A30" font-family="Inter, sans-serif">
+        <g transform="translate(106 94)" fill="none" stroke="#263A30" stroke-width="2.2">
+          <path d="M0 20 Q-26 -6 0 -32 Q26 -6 0 20Z"/>
+          <path d="M0 20 Q-32 20 -32 -13 Q0 -9 0 20Z M0 20 Q32 20 32 -13 Q0 -9 0 20Z"/>
+        </g>
+        <text x="160" y="102" font-size="27" font-weight="600" letter-spacing="5">LUNE BOTANICS</text>
+        <g font-family="Georgia, serif" font-size="105" letter-spacing="-4">
+          <text x="70" y="282">{{firstLine}}</text>
+          <text x="70" y="385" font-style="italic">{{lastLine}}</text>
+        </g>
+        <line x1="78" y1="447" x2="506" y2="447" stroke="#263A30" stroke-opacity="0.45" stroke-width="1.6"/>
+        <text x="77" y="534" font-size="61" font-weight="500" letter-spacing="-2">{{price}}</text>
+        <text x="246" y="526" font-size="23">{{size}}</text>
+        <text x="506" y="526" text-anchor="end" font-size="22" letter-spacing="2">{{sku}}</text>
       </g>
     </svg>`
+  }, {
+    type: 'IMAGE',
+    src: '{{photo}}',
+    position: 'custom',
+    anchor: 'top-left',
+    x: 613,
+    y: 45,
+    width: 530,
+    height: 530,
+    resize: 'contain',
+    track: 1
   }]
 };
 
-// Restrict the fictional schedule to text that fits this layout and is safe in SVG.
+function checkPhoto(value) {
+  try {
+    const url = new URL(value);
+    return url.protocol === 'https:' && !url.username && !url.password &&
+      !url.search && !url.hash && url.pathname.toLowerCase().endsWith('.png');
+  } catch {
+    return false;
+  }
+}
+
 export function buildBatch(rows) {
   if (!Array.isArray(rows) || rows.length < 1 || rows.length > 3) {
-    throw Error('Use one to three events per run.');
+    throw Error('Use one to three products per run.');
   }
-  const ids = new Set();
-  const items = rows.map(({ id, title, date, color, angle }, index) => {
-    if (typeof id !== 'string' || !/^[a-z][a-z0-9-]{0,23}$/.test(id) || ids.has(id)) {
-      throw Error(`Row ${index}: use a unique lowercase event ID.`);
+  const skus = new Set();
+  const items = rows.map(({ sku, name, price, size, color, photo }, index) => {
+    if (typeof sku !== 'string' || !/^[A-Z]{2}-[0-9]{3}$/.test(sku) || skus.has(sku)) {
+      throw Error(`Row ${index}: use a unique SKU like CR-101.`);
     }
-    ids.add(id);
-    if (typeof title !== 'string' || !/^[A-Za-z0-9][A-Za-z0-9 ]{0,8}$/.test(title) ||
-        typeof date !== 'string' || !/^\d{2} [A-Z]{3}$/.test(date) ||
+    skus.add(sku);
+    if (typeof name !== 'string' || !/^[A-Za-z]+(?: [A-Za-z]+){1,2}$/.test(name) ||
+        typeof price !== 'string' || !/^\$[1-9][0-9]{0,2}$/.test(price) ||
+        typeof size !== 'string' || !/^[1-9][0-9]{0,2} ml$/.test(size) ||
         typeof color !== 'string' || !/^#[A-Fa-f0-9]{6}$/.test(color) ||
-        !Number.isInteger(angle) || angle < 0 || angle > 360) {
-      throw Error(`Review ${id}: check title, date, color and angle against data/events.json.`);
+        !checkPhoto(photo)) {
+      throw Error(`Review ${sku}: check the name, price, size, color and PNG URL in data/products.json.`);
     }
-    return { name: id, variables: { title, date, color, angle } };
+    const split = name.lastIndexOf(' ');
+    const firstLine = name.slice(0, split);
+    const lastLine = name.slice(split + 1);
+    if (firstLine.length > 10 || lastLine.length > 9) {
+      throw Error(`${sku}: use up to 10 characters on the first line and 9 on the last.`);
+    }
+    return { name: sku, variables: { sku, firstLine, lastLine, price, size, color, photo } };
   });
-  return { name: 'Open Press March', payload, items };
+  return { name: 'Lune Botanics catalog', payload, items };
 }
