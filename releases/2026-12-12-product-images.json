@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-12",
+  "examples": [
+    {
+      "id": "image-rendering-api",
+      "sourceCommit": "e57427d9b0e35a44dd7bac22e108a63b2be2056a",
+      "sourceUrl": "https://github.com/Zvid-io/blog-examples/tree/e57427d9b0e35a44dd7bac22e108a63b2be2056a/examples/image-rendering-api",
+      "cdnUrl": "https://cdn.zvid.io/blog/image-rendering-api/488951f6012c/image-rendering-api-example.zip",
+      "bytes": 11526,
+      "sha256": "488951f6012c60e66caf1c5aba439048103165470520bbe65f0949f0b429ea30",
+      "archiveRoot": "image-rendering-api/",
+      "verifiedAt": "2026-12-12T11:05:11.328Z"
+    },
+    {
+      "id": "bulk-image-generation-api",
+      "sourceCommit": "e57427d9b0e35a44dd7bac22e108a63b2be2056a",
+      "sourceUrl": "https://github.com/Zvid-io/blog-examples/tree/e57427d9b0e35a44dd7bac22e108a63b2be2056a/examples/bulk-image-generation-api",
+      "cdnUrl": "https://cdn.zvid.io/blog/bulk-image-generation-api/662b71de4c98/bulk-image-generation-api-example.zip",
+      "bytes": 13189,
+      "sha256": "662b71de4c98d02d24dbdcd74208ee7c2864db98cf98b61bbf400e9e73db31c6",
+      "archiveRoot": "bulk-image-generation-api/",
+      "verifiedAt": "2026-12-12T11:05:17.214Z"
+    }
+  ]
+}
