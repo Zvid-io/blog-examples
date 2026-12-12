@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-12",
+  "examples": [
+    {
+      "id": "image-rendering-api",
+      "sourceCommit": "1f8e101a8a59c2db9d6339a68b59db3b78197cd9",
+      "sourceUrl": "https://github.com/Zvid-io/blog-examples/tree/1f8e101a8a59c2db9d6339a68b59db3b78197cd9/examples/image-rendering-api",
+      "cdnUrl": "https://cdn.zvid.io/blog/image-rendering-api/d31ba2c527c4/image-rendering-api-example.zip",
+      "bytes": 11112,
+      "sha256": "d31ba2c527c4d661956a765cfb58df880b69279287897e0ffe17d8f1a73250a3",
+      "archiveRoot": "image-rendering-api/",
+      "verifiedAt": "2026-12-12T10:30:44.035Z"
+    },
+    {
+      "id": "bulk-image-generation-api",
+      "sourceCommit": "1f8e101a8a59c2db9d6339a68b59db3b78197cd9",
+      "sourceUrl": "https://github.com/Zvid-io/blog-examples/tree/1f8e101a8a59c2db9d6339a68b59db3b78197cd9/examples/bulk-image-generation-api",
+      "cdnUrl": "https://cdn.zvid.io/blog/bulk-image-generation-api/42aff1e3b8f5/bulk-image-generation-api-example.zip",
+      "bytes": 12002,
+      "sha256": "42aff1e3b8f55b9b24b1274f8dfe9b73a636d95a52e67d0468b78862d4bb2d97",
+      "archiveRoot": "bulk-image-generation-api/",
+      "verifiedAt": "2026-12-12T10:30:49.492Z"
+    },
+    {
+      "id": "html-css-video-generation",
+      "sourceCommit": "1f8e101a8a59c2db9d6339a68b59db3b78197cd9",
+      "sourceUrl": "https://github.com/Zvid-io/blog-examples/tree/1f8e101a8a59c2db9d6339a68b59db3b78197cd9/examples/html-css-video-generation",
+      "cdnUrl": "https://cdn.zvid.io/blog/html-css-video-generation/7527d04d5b79/html-css-video-generation-example.zip",
+      "bytes": 12348,
+      "sha256": "7527d04d5b79b1cf8bb960c1cd144fae3320aa0dfea08353a29d379d4f953db5",
+      "archiveRoot": "html-css-video-generation/",
+      "verifiedAt": "2026-12-12T10:30:55.344Z"
+    }
+  ]
+}
