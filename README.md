@@ -6,6 +6,9 @@ Small, runnable code examples that accompany the [Zvid blog](https://zvid.io/blo
 
 | Example | What you learn | Default behavior | Download |
 | --- | --- | --- | --- |
+| [Single image from JSON](examples/image-rendering-api/) | Save a release card as a PNG, JPG or WebP and resume a download by job ID | Validation consumes no render credits. Rendering is explicit. | See the example README |
+| [Batch images](examples/bulk-image-generation-api/) | Turn three workshop records and one design into individually named PNGs | Validation consumes no render credits. Rendering is explicit. | See the example README |
+| [HTML and CSS to MP4](examples/html-css-video-generation/) | Animate an order tracker and save a six-second MP4 | Validation consumes no render credits. Rendering is explicit. | See the example README |
 | [News summary template](examples/news-summary-video-template-json/) | Turn reviewed fictional news records into repeated story cards with source labels | Offline build and tests; validation and paid rendering are separate commands | [ZIP](https://cdn.zvid.io/blog/news-summary-video-template-json/673d628de76b/news-summary-video-template-json-example.zip) |
 | [Voiceover and scene timing](examples/sync-voiceover-captions-scene-timing/) | Derive scenes, captions and visual cues from one reviewed narration timeline | Offline build and tests; validation and paid rendering are separate commands | [ZIP](https://cdn.zvid.io/blog/sync-voiceover-captions-scene-timing/d16225e4589c/sync-voiceover-captions-scene-timing-example.zip) |
 | [Educational explainer template](examples/educational-explainer-json/) | Map reviewed lesson data into repeated teaching scenes and an optional worked example | API validation consumes no render credits; rendering is explicit | [ZIP](https://cdn.zvid.io/blog/educational-explainer-json/eb2e15680d89/educational-explainer-json-example.zip) |

@@ -22,7 +22,19 @@ jobs:
       fail-fast: false
       matrix:
         node: [22, 24]
-        example: [car-listing-video, json-subtitles, video-data-contract, debug-invalid-json, video-rendering-webhooks, generate-video-from-json, short-form-json, video-template-validation, ai-video-backend]
+        example:
+          - car-listing-video
+          - json-subtitles
+          - video-data-contract
+          - debug-invalid-json
+          - video-rendering-webhooks
+          - generate-video-from-json
+          - short-form-json
+          - video-template-validation
+          - ai-video-backend
+          - image-rendering-api
+          - bulk-image-generation-api
+          - html-css-video-generation
     defaults:
       run:
         working-directory: examples/${{ matrix.example }}

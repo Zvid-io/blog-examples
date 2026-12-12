@@ -1,0 +1,16 @@
+{
+  "id": "bulk-image-generation-api",
+  "title": "Generate three event cards with the bulk image generation API",
+  "description": "Turn one SVG and three schedule entries into named PNGs. Validate the rows, submit one batch and resume an interrupted download.",
+  "articleUrl": "https://zvid.io/blog/developer-tutorials/bulk-image-generation-api",
+  "runtime": {
+    "name": "Node.js",
+    "minimumVersion": 22
+  },
+  "commands": {
+    "check": "npm run check",
+    "test": "npm test"
+  },
+  "defaultMode": "free-api-validation",
+  "paidRenderCommand": "npm run render"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "zvid-blog-html-css-video-generation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.9" },
+  "scripts": {
+    "check": "node --check src/project.js && node --check src/client.js && node --check src/index.js",
+    "test": "node --test tests/*.test.js",
+    "build": "node src/index.js build",
+    "start": "node --env-file-if-exists=.env src/index.js validate",
+    "render": "node --env-file-if-exists=.env src/index.js render",
+    "resume": "node --env-file-if-exists=.env src/index.js resume"
+  }
+}

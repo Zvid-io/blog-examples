@@ -1,0 +1,16 @@
+{
+  "name": "zvid-blog-bulk-image-generation-api",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --env-file=.env src/cli.js validate",
+    "render": "node --env-file=.env src/cli.js render",
+    "resume": "node --env-file=.env src/cli.js resume",
+    "check": "node --check src/cli.js && node --check src/batch.js && node --check src/design.js",
+    "test": "node --test tests/*.test.js"
+  }
+}

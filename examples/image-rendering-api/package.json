@@ -1,0 +1,14 @@
+{
+  "name": "zvid-image-rendering-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node src/index.js validate",
+    "render": "node src/index.js render",
+    "resume": "node src/index.js resume",
+    "check": "node --check src/index.js && node --check src/card.js && node --check src/render.js",
+    "test": "node --test"
+  }
+}
