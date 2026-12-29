@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-29",
+  "examples": [
+    {
+      "id": "zvid-vs-json2video-benchmark",
+      "sourceCommit": "86eba2f5955eec7ba8ddedfb015c4ff262ff4c55",
+      "sourceUrl": "https://github.com/Zvid-io/blog-examples/tree/86eba2f5955eec7ba8ddedfb015c4ff262ff4c55/examples/zvid-vs-json2video-benchmark",
+      "cdnUrl": "https://cdn.zvid.io/blog/zvid-vs-json2video-rendering-benchmark/db40f9afd08b/benchmark-kit.zip",
+      "bytes": 48962,
+      "sha256": "db40f9afd08bd98b89ea063830d20cf82f42041b0cd9e27efa2707dcab4e4668",
+      "archiveRoot": "zvid-vs-json2video-benchmark/",
+      "verifiedAt": "2026-12-29T12:29:28.391Z"
+    }
+  ]
+}

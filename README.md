@@ -6,7 +6,7 @@ Small, runnable code examples that accompany the [Zvid blog](https://zvid.io/blo
 
 | Example | What you learn | Default behavior | Download |
 | --- | --- | --- | --- |
-| [Zvid vs JSON2Video benchmark](examples/zvid-vs-json2video-benchmark/) | Inspect four pairs of native projects and verify measured Zvid results | Offline analysis. Rendering requires explicit consent and a cap. | [Source](examples/zvid-vs-json2video-benchmark/) |
+| [Zvid vs JSON2Video benchmark](examples/zvid-vs-json2video-benchmark/) | Inspect four pairs of native projects and verify measured Zvid results | Offline analysis. Rendering requires explicit consent and a cap. | [ZIP](https://cdn.zvid.io/blog/zvid-vs-json2video-rendering-benchmark/db40f9afd08b/benchmark-kit.zip) |
 | [Image rendering API](examples/image-rendering-api/) | Combine a headphone photo, product name and price into a PNG, JPG or WebP | Validation consumes no render credits. Rendering is explicit. | [ZIP](https://cdn.zvid.io/blog/image-rendering-api/488951f6012c/image-rendering-api-example.zip) |
 | [Bulk image generation API](examples/bulk-image-generation-api/) | Create three skincare product cards from one design and save each PNG by SKU | Validation consumes no render credits. Rendering is explicit. | [ZIP](https://cdn.zvid.io/blog/bulk-image-generation-api/662b71de4c98/bulk-image-generation-api-example.zip) |
 | [HTML and CSS to MP4](examples/html-css-video-generation/) | Animate an order tracker and save a six-second MP4 | Validation consumes no render credits. Rendering is explicit. | [ZIP](https://cdn.zvid.io/blog/html-css-video-generation/7527d04d5b79/html-css-video-generation-example.zip) |
