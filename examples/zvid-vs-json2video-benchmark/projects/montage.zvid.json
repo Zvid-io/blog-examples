@@ -1,0 +1,107 @@
+{
+  "name": "montage",
+  "resolution": "full-hd",
+  "width": 1920,
+  "height": 1080,
+  "frameRate": 25,
+  "duration": 30,
+  "outputFormat": "mp4",
+  "backgroundColor": "#16152F",
+  "visuals": [
+    {
+      "type": "TEXT",
+      "text": "COASTLINES   /   01",
+      "x": 960,
+      "y": 540,
+      "width": 1840,
+      "anchor": "center-center",
+      "enterBegin": 0,
+      "exitEnd": 4,
+      "track": 3,
+      "enterAnimation": "fade",
+      "enterEnd": 0.6,
+      "exitAnimation": "fade",
+      "exitBegin": 3.4,
+      "style": {
+        "fontFamily": "Arial",
+        "fontWeight": "700",
+        "fontSize": "90px",
+        "textAlign": "center",
+        "color": "#FFFFFF"
+      }
+    }
+  ],
+  "audios": [
+    {
+      "src": "https://cdn.zvid.io/blog/zvid-vs-json2video-rendering-benchmark/7ddc68c47d4c/air.wav",
+      "enter": 0,
+      "exit": 30,
+      "audioBegin": 0,
+      "audioEnd": 30,
+      "volume": 1
+    }
+  ],
+  "scenes": [
+    {
+      "duration": 10.4,
+      "backgroundColor": "#16152F",
+      "visuals": [
+        {
+          "type": "VIDEO",
+          "src": "https://cdn.zvid.io/blog/zvid-vs-json2video-rendering-benchmark/916a721408ef/field-1.mp4",
+          "width": 1920,
+          "height": 1080,
+          "resize": "cover",
+          "position": "center-center",
+          "volume": 0,
+          "videoBegin": 0,
+          "videoEnd": 10.4,
+          "enterBegin": 0,
+          "exitEnd": 10.4
+        }
+      ],
+      "transition": "fade",
+      "transitionDuration": 0.4
+    },
+    {
+      "duration": 10.4,
+      "backgroundColor": "#16152F",
+      "visuals": [
+        {
+          "type": "VIDEO",
+          "src": "https://cdn.zvid.io/blog/zvid-vs-json2video-rendering-benchmark/c7289e50d957/field-2.mp4",
+          "width": 1920,
+          "height": 1080,
+          "resize": "cover",
+          "position": "center-center",
+          "volume": 0,
+          "videoBegin": 0,
+          "videoEnd": 10.4,
+          "enterBegin": 0,
+          "exitEnd": 10.4
+        }
+      ],
+      "transition": "wipeleft",
+      "transitionDuration": 0.4
+    },
+    {
+      "duration": 10,
+      "backgroundColor": "#16152F",
+      "visuals": [
+        {
+          "type": "VIDEO",
+          "src": "https://cdn.zvid.io/blog/zvid-vs-json2video-rendering-benchmark/052674009b21/field-3.mp4",
+          "width": 1920,
+          "height": 1080,
+          "resize": "cover",
+          "position": "center-center",
+          "volume": 0,
+          "videoBegin": 0,
+          "videoEnd": 10,
+          "enterBegin": 0,
+          "exitEnd": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "resolution": "custom",
+  "width": 1080,
+  "height": 1920,
+  "fps": 25,
+  "quality": "high",
+  "scenes": [
+    {
+      "duration": 5,
+      "background-color": "#16152F",
+      "elements": []
+    },
+    {
+      "duration": 5,
+      "background-color": "#123833",
+      "elements": []
+    },
+    {
+      "duration": 5,
+      "background-color": "#382439",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "type": "image",
+      "src": "https://cdn.zvid.io/blog/image-rendering-api/2dfd81be8549/studio-headphones-1280.jpg",
+      "x": 60,
+      "y": 250,
+      "width": 960,
+      "height": 1438,
+      "start": 0,
+      "duration": 15,
+      "fade-in": 0.4
+    },
+    {
+      "type": "text",
+      "text": "MONO AUDIO   /   01",
+      "style": "001",
+      "width": 1000,
+      "height": 84,
+      "x": 40,
+      "y": 84,
+      "start": 0,
+      "duration": 15,
+      "settings": {
+        "font-family": "Arial",
+        "font-size": "42px",
+        "font-weight": "700",
+        "text-align": "center",
+        "color": "#FFFFFF"
+      }
+    },
+    {
+      "type": "text",
+      "text": "STUDIO ONE",
+      "style": "001",
+      "width": 1000,
+      "height": 168,
+      "x": 40,
+      "y": 1696,
+      "start": 0,
+      "duration": 5,
+      "fade-in": 0.4,
+      "fade-out": 0.4,
+      "settings": {
+        "font-family": "Arial",
+        "font-size": "84px",
+        "font-weight": "700",
+        "text-align": "center",
+        "color": "#FFF5A5"
+      }
+    },
+    {
+      "type": "text",
+      "text": "OVER EAR",
+      "style": "001",
+      "width": 1000,
+      "height": 168,
+      "x": 40,
+      "y": 1696,
+      "start": 5,
+      "duration": 5,
+      "fade-in": 0.4,
+      "fade-out": 0.4,
+      "settings": {
+        "font-family": "Arial",
+        "font-size": "84px",
+        "font-weight": "700",
+        "text-align": "center",
+        "color": "#FFF5A5"
+      }
+    },
+    {
+      "type": "text",
+      "text": "$149",
+      "style": "001",
+      "width": 1000,
+      "height": 168,
+      "x": 40,
+      "y": 1696,
+      "start": 10,
+      "duration": 5,
+      "fade-in": 0.4,
+      "fade-out": 0.4,
+      "settings": {
+        "font-family": "Arial",
+        "font-size": "84px",
+        "font-weight": "700",
+        "text-align": "center",
+        "color": "#FFF5A5"
+      }
+    }
+  ]
+}

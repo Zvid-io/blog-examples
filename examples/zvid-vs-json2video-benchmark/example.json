@@ -1,0 +1,16 @@
+{
+  "id": "zvid-vs-json2video-benchmark",
+  "title": "Zvid vs JSON2Video benchmark",
+  "description": "Compare four native requests and inspect delivery and playback for matched projects.",
+  "articleUrl": "https://zvid.io/blog/engineering/zvid-vs-json2video-rendering-benchmark",
+  "runtime": {
+    "name": "Node.js",
+    "minimumVersion": 22
+  },
+  "commands": {
+    "check": "npm run check",
+    "test": "npm test"
+  },
+  "defaultMode": "offline",
+  "paidRenderCommand": "node src/cli.mjs live --execute --max=390 --out=my-runs"
+}

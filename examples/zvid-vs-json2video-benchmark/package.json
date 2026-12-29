@@ -1,0 +1,16 @@
+{
+  "name": "zvid-vs-json2video-benchmark",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node src/cli.mjs verify",
+    "test": "node --test tests/*.test.mjs",
+    "estimate": "node src/cli.mjs estimate",
+    "measure": "node src/cli.mjs live",
+    "analyze": "node src/cli.mjs analyze"
+  }
+}

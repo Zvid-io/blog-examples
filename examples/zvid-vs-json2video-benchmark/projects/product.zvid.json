@@ -1,0 +1,127 @@
+{
+  "name": "product",
+  "resolution": "custom",
+  "width": 1080,
+  "height": 1920,
+  "frameRate": 25,
+  "duration": 15,
+  "outputFormat": "mp4",
+  "backgroundColor": "#16152F",
+  "visuals": [
+    {
+      "type": "IMAGE",
+      "src": "https://cdn.zvid.io/blog/image-rendering-api/2dfd81be8549/studio-headphones-1280.jpg",
+      "x": 60,
+      "y": 250,
+      "width": 960,
+      "height": 1438,
+      "anchor": "top-left",
+      "resize": "cover",
+      "enterBegin": 0,
+      "exitEnd": 15,
+      "enterAnimation": "fade",
+      "enterEnd": 0.4
+    },
+    {
+      "type": "TEXT",
+      "text": "MONO AUDIO   /   01",
+      "x": 540,
+      "y": 126,
+      "width": 1000,
+      "anchor": "center-center",
+      "enterBegin": 0,
+      "exitEnd": 15,
+      "track": 3,
+      "style": {
+        "fontFamily": "Arial",
+        "fontWeight": "700",
+        "fontSize": "42px",
+        "textAlign": "center",
+        "color": "#FFFFFF"
+      }
+    },
+    {
+      "type": "TEXT",
+      "text": "STUDIO ONE",
+      "x": 540,
+      "y": 1780,
+      "width": 1000,
+      "anchor": "center-center",
+      "enterBegin": 0,
+      "exitEnd": 5,
+      "track": 3,
+      "enterAnimation": "fade",
+      "enterEnd": 0.4,
+      "exitAnimation": "fade",
+      "exitBegin": 4.6,
+      "style": {
+        "fontFamily": "Arial",
+        "fontWeight": "700",
+        "fontSize": "84px",
+        "textAlign": "center",
+        "color": "#FFF5A5"
+      }
+    },
+    {
+      "type": "TEXT",
+      "text": "OVER EAR",
+      "x": 540,
+      "y": 1780,
+      "width": 1000,
+      "anchor": "center-center",
+      "enterBegin": 5,
+      "exitEnd": 10,
+      "track": 3,
+      "enterAnimation": "fade",
+      "enterEnd": 5.4,
+      "exitAnimation": "fade",
+      "exitBegin": 9.6,
+      "style": {
+        "fontFamily": "Arial",
+        "fontWeight": "700",
+        "fontSize": "84px",
+        "textAlign": "center",
+        "color": "#FFF5A5"
+      }
+    },
+    {
+      "type": "TEXT",
+      "text": "$149",
+      "x": 540,
+      "y": 1780,
+      "width": 1000,
+      "anchor": "center-center",
+      "enterBegin": 10,
+      "exitEnd": 15,
+      "track": 3,
+      "enterAnimation": "fade",
+      "enterEnd": 10.4,
+      "exitAnimation": "fade",
+      "exitBegin": 14.6,
+      "style": {
+        "fontFamily": "Arial",
+        "fontWeight": "700",
+        "fontSize": "84px",
+        "textAlign": "center",
+        "color": "#FFF5A5"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "duration": 5,
+      "backgroundColor": "#16152F",
+      "visuals": []
+    },
+    {
+      "duration": 5,
+      "backgroundColor": "#123833",
+      "visuals": []
+    },
+    {
+      "duration": 5,
+      "backgroundColor": "#382439",
+      "visuals": []
+    }
+  ]
+}

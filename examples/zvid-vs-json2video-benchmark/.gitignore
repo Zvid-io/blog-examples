@@ -1,0 +1,11 @@
+node_modules/
+.env*
+out/
+*.mp4
+*.private.json
+*.ndjson
+
+*.private.csv
+*.private.json.tmp
+my-runs/
+!.env.example

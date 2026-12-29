@@ -23,6 +23,7 @@ jobs:
       matrix:
         node: [22, 24]
         example:
+          - zvid-vs-json2video-benchmark
           - car-listing-video
           - json-subtitles
           - video-data-contract

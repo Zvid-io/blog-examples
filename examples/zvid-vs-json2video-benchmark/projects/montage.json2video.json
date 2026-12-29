@@ -1,0 +1,93 @@
+{
+  "resolution": "custom",
+  "width": 1920,
+  "height": 1080,
+  "fps": 25,
+  "quality": "high",
+  "scenes": [
+    {
+      "duration": 10.4,
+      "background-color": "#16152F",
+      "elements": [
+        {
+          "type": "video",
+          "src": "https://cdn.zvid.io/blog/zvid-vs-json2video-rendering-benchmark/916a721408ef/field-1.mp4",
+          "width": 1920,
+          "height": 1080,
+          "resize": "cover",
+          "volume": 0,
+          "duration": 10.4
+        }
+      ]
+    },
+    {
+      "duration": 10.4,
+      "background-color": "#16152F",
+      "elements": [
+        {
+          "type": "video",
+          "src": "https://cdn.zvid.io/blog/zvid-vs-json2video-rendering-benchmark/c7289e50d957/field-2.mp4",
+          "width": 1920,
+          "height": 1080,
+          "resize": "cover",
+          "volume": 0,
+          "duration": 10.4
+        }
+      ],
+      "transition": {
+        "type": "xfade",
+        "style": "fade",
+        "duration": 0.4
+      }
+    },
+    {
+      "duration": 10,
+      "background-color": "#16152F",
+      "elements": [
+        {
+          "type": "video",
+          "src": "https://cdn.zvid.io/blog/zvid-vs-json2video-rendering-benchmark/052674009b21/field-3.mp4",
+          "width": 1920,
+          "height": 1080,
+          "resize": "cover",
+          "volume": 0,
+          "duration": 10
+        }
+      ],
+      "transition": {
+        "type": "xfade",
+        "style": "wipeleft",
+        "duration": 0.4
+      }
+    }
+  ],
+  "elements": [
+    {
+      "type": "text",
+      "text": "COASTLINES   /   01",
+      "style": "001",
+      "width": 1840,
+      "height": 180,
+      "x": 40,
+      "y": 450,
+      "start": 0,
+      "duration": 4,
+      "fade-in": 0.6,
+      "fade-out": 0.6,
+      "settings": {
+        "font-family": "Arial",
+        "font-size": "90px",
+        "font-weight": "700",
+        "text-align": "center",
+        "color": "#FFFFFF"
+      }
+    },
+    {
+      "type": "audio",
+      "src": "https://cdn.zvid.io/blog/zvid-vs-json2video-rendering-benchmark/7ddc68c47d4c/air.wav",
+      "start": 0,
+      "duration": 30,
+      "volume": 1
+    }
+  ]
+}

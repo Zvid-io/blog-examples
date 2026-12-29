@@ -1,0 +1,120 @@
+{
+  "resolution": "custom",
+  "width": 1920,
+  "height": 1080,
+  "fps": 25,
+  "quality": "high",
+  "scenes": [
+    {
+      "duration": 15,
+      "background-color": "#000000",
+      "elements": [
+        {
+          "type": "video",
+          "src": "https://cdn.zvid.io/blog/zvid-vs-json2video-rendering-benchmark/916a721408ef/field-1.mp4",
+          "width": 1920,
+          "height": 1080,
+          "resize": "cover",
+          "volume": 0,
+          "duration": 15,
+          "fade-in": 1
+        }
+      ]
+    },
+    {
+      "duration": 15,
+      "background-color": "#000000",
+      "elements": [
+        {
+          "type": "video",
+          "src": "https://cdn.zvid.io/blog/zvid-vs-json2video-rendering-benchmark/c7289e50d957/field-2.mp4",
+          "width": 1920,
+          "height": 1080,
+          "resize": "cover",
+          "volume": 0,
+          "duration": 15
+        }
+      ]
+    },
+    {
+      "duration": 15,
+      "background-color": "#000000",
+      "elements": [
+        {
+          "type": "video",
+          "src": "https://cdn.zvid.io/blog/zvid-vs-json2video-rendering-benchmark/052674009b21/field-3.mp4",
+          "width": 1920,
+          "height": 1080,
+          "resize": "cover",
+          "volume": 0,
+          "duration": 15
+        }
+      ]
+    },
+    {
+      "duration": 15,
+      "background-color": "#000000",
+      "elements": [
+        {
+          "type": "video",
+          "src": "https://cdn.zvid.io/blog/zvid-vs-json2video-rendering-benchmark/9d8436a4c953/field-4.mp4",
+          "width": 1920,
+          "height": 1080,
+          "resize": "cover",
+          "volume": 0,
+          "duration": 15,
+          "fade-out": 1
+        }
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "type": "text",
+      "text": "A MINUTE OUTSIDE",
+      "style": "001",
+      "width": 1840,
+      "height": 200,
+      "x": 40,
+      "y": 380,
+      "start": 0,
+      "duration": 10,
+      "fade-in": 1,
+      "fade-out": 1,
+      "settings": {
+        "font-family": "Arial",
+        "font-size": "100px",
+        "font-weight": "700",
+        "text-align": "center",
+        "color": "#FFFFFF"
+      }
+    },
+    {
+      "type": "text",
+      "text": "60 SECONDS   /   25 FPS   /   01",
+      "style": "001",
+      "width": 1840,
+      "height": 76,
+      "x": 40,
+      "y": 552,
+      "start": 0,
+      "duration": 10,
+      "fade-in": 1,
+      "fade-out": 1,
+      "settings": {
+        "font-family": "Arial",
+        "font-size": "38px",
+        "font-weight": "700",
+        "text-align": "center",
+        "color": "#FFFFFF"
+      }
+    },
+    {
+      "type": "audio",
+      "src": "https://cdn.zvid.io/blog/zvid-vs-json2video-rendering-benchmark/7ddc68c47d4c/air.wav",
+      "start": 0,
+      "duration": 60,
+      "volume": 1
+    }
+  ]
+}

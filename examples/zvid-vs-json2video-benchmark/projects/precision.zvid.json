@@ -1,0 +1,90 @@
+{
+  "name": "precision",
+  "resolution": "full-hd",
+  "width": 1920,
+  "height": 1080,
+  "frameRate": 25,
+  "duration": 10,
+  "outputFormat": "mp4",
+  "backgroundColor": "#16152F",
+  "visuals": [
+    {
+      "type": "IMAGE",
+      "src": "https://cdn.zvid.io/blog/zvid-vs-json2video-rendering-benchmark/ba4f0c500660/signal.png",
+      "x": 880,
+      "y": 460,
+      "width": 160,
+      "height": 160,
+      "anchor": "top-left",
+      "resize": "cover",
+      "enterBegin": 1,
+      "exitEnd": 1.08
+    },
+    {
+      "type": "IMAGE",
+      "src": "https://cdn.zvid.io/blog/zvid-vs-json2video-rendering-benchmark/ba4f0c500660/signal.png",
+      "x": 880,
+      "y": 460,
+      "width": 160,
+      "height": 160,
+      "anchor": "top-left",
+      "resize": "cover",
+      "enterBegin": 5,
+      "exitEnd": 5.08
+    },
+    {
+      "type": "IMAGE",
+      "src": "https://cdn.zvid.io/blog/zvid-vs-json2video-rendering-benchmark/ba4f0c500660/signal.png",
+      "x": 880,
+      "y": 460,
+      "width": 160,
+      "height": 160,
+      "anchor": "top-left",
+      "resize": "cover",
+      "enterBegin": 9,
+      "exitEnd": 9.08
+    },
+    {
+      "type": "TEXT",
+      "text": "SYNC   /   01",
+      "x": 960,
+      "y": 850,
+      "width": 1840,
+      "anchor": "center-center",
+      "enterBegin": 0,
+      "exitEnd": 10,
+      "track": 3,
+      "style": {
+        "fontFamily": "Arial",
+        "fontWeight": "700",
+        "fontSize": "46px",
+        "textAlign": "center",
+        "color": "#FFFFFF"
+      }
+    }
+  ],
+  "audios": [
+    {
+      "src": "https://cdn.zvid.io/blog/zvid-vs-json2video-rendering-benchmark/fcdb071bf765/ticks.wav",
+      "enter": 0,
+      "exit": 10,
+      "audioBegin": 0,
+      "audioEnd": 10,
+      "volume": 1
+    }
+  ],
+  "scenes": [
+    {
+      "duration": 7,
+      "backgroundColor": "#16152F",
+      "visuals": [],
+      "transition": "wipeleft",
+      "transitionDuration": 4
+    },
+    {
+      "duration": 7,
+      "backgroundColor": "#12C7B6",
+      "visuals": []
+    }
+  ]
+}

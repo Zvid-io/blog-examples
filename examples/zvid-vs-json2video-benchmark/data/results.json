@@ -1,0 +1,3661 @@
+{
+  "version": "2026-12-29.1",
+  "date": "2026-12-29",
+  "publisher": "Zvid",
+  "scope": "Native project sizes for both formats. Runtime observations for Zvid only. No head-to-head speed ranking.",
+  "settings": {
+    "fps": 25,
+    "container": "MP4",
+    "client": "One Windows client, Node 24.0.2, FFmpeg 6.1.2",
+    "region": "Client region unverified",
+    "concurrentRenders": 1,
+    "queue": "Idle worker and empty active and waiting lists checked before each Zvid submission",
+    "cache": "Default settings, inputs preflighted",
+    "timer": "POST start to complete success notification, verified against status",
+    "samples": "Three variants of each project, then separate replay statistics",
+    "formula": "Median of sorted values, minimum and maximum. Milliseconds except where indicated."
+  },
+  "exclusions": [
+    "Two paired layout pilots (10 s and 15 s) excluded before the corrected runs.",
+    "One 30 s Zvid attempt failed the input size check. Zero net debit. Replaced the audio in both inputs."
+  ],
+  "projects": [
+    {
+      "name": "precision",
+      "seconds": 10,
+      "zvid": {
+        "bytes": 1399,
+        "keys": 70,
+        "depth": 4,
+        "normalizedBytes": 1072
+      },
+      "json2video": {
+        "bytes": 1196,
+        "keys": 61,
+        "depth": 4,
+        "normalizedBytes": 869
+      }
+    },
+    {
+      "name": "product",
+      "seconds": 15,
+      "zvid": {
+        "bytes": 1771,
+        "keys": 103,
+        "depth": 4,
+        "normalizedBytes": 1692
+      },
+      "json2video": {
+        "bytes": 1466,
+        "keys": 91,
+        "depth": 4,
+        "normalizedBytes": 1387
+      }
+    },
+    {
+      "name": "montage",
+      "seconds": 30,
+      "zvid": {
+        "bytes": 1689,
+        "keys": 82,
+        "depth": 5,
+        "normalizedBytes": 1361
+      },
+      "json2video": {
+        "bytes": 1366,
+        "keys": 67,
+        "depth": 5,
+        "normalizedBytes": 1038
+      }
+    },
+    {
+      "name": "extended",
+      "seconds": 60,
+      "zvid": {
+        "bytes": 2294,
+        "keys": 115,
+        "depth": 5,
+        "normalizedBytes": 1883
+      },
+      "json2video": {
+        "bytes": 1770,
+        "keys": 88,
+        "depth": 5,
+        "normalizedBytes": 1359
+      }
+    }
+  ],
+  "rows": [
+    {
+      "pair": "montage-1",
+      "name": "montage",
+      "seconds": 30,
+      "trial": 1,
+      "provider": "zvid",
+      "kind": "primary",
+      "first": "zvid",
+      "utc": "2026-12-29T12:05:50.190Z",
+      "status": "completed",
+      "reads": 3,
+      "hash": "dcc5dd40aedb3cb98c7454a7d042d7e7791e62d07bb8797d43ff3b94d50abaf6",
+      "width": 1920,
+      "height": 1080,
+      "codec": "h264",
+      "fps": "25/1",
+      "pixelFormat": "yuv420p",
+      "audio": "aac",
+      "audioRate": 48000,
+      "audioSeconds": 30,
+      "firstFrameMs": 0,
+      "lastFrameMs": 29960,
+      "irregularGaps": 0,
+      "minGapMs": 39.99999999999818,
+      "maxGapMs": 40.00000000000364,
+      "cuts": [
+        {
+          "frame": 250,
+          "strongest": 250,
+          "offset": 0,
+          "change": [
+            2.2330246913580245,
+            1.5219907407407407,
+            2.271219135802469,
+            1.5476466049382716,
+            46.60706018518518,
+            12.255015432098766,
+            11.6875,
+            11.99826388888889,
+            11.401813271604938,
+            12.165702160493828,
+            11.692322530864198,
+            11.918788580246913,
+            11.411072530864198,
+            12.318094135802468,
+            11.931327160493828,
+            0.41570216049382713,
+            0.11323302469135803,
+            0.40914351851851855,
+            0.4504243827160494
+          ]
+        },
+        {
+          "frame": 500,
+          "strongest": 500,
+          "offset": 0,
+          "change": [
+            0.6678240740740741,
+            0.5084876543209876,
+            0.6763117283950617,
+            0.470679012345679,
+            49.364583333333336,
+            6.548611111111111,
+            6.315586419753086,
+            7.02295524691358,
+            8.482060185185185,
+            9.853780864197532,
+            10.324652777777779,
+            9.652199074074074,
+            9.783179012345679,
+            9.706404320987655,
+            8.68383487654321,
+            0.5044367283950617,
+            0.5408950617283951,
+            1.0675154320987654,
+            0.5866126543209876
+          ]
+        }
+      ],
+      "darkFrames": [],
+      "silentFrames": [],
+      "reusedId": false,
+      "ackMs": 352.9436000000005,
+      "notifyMs": 37560.320700000004,
+      "waitRatio": 1.25201069,
+      "mib": 25.769429206848145,
+      "averageMbps": 7.205654666666667,
+      "durationErrorMs": 0,
+      "observedMs": 37926.490900000004,
+      "providerMs": 37113,
+      "pickupMs": 45890.551400000004,
+      "deliveries": 1,
+      "bytes": 27021205,
+      "firstMs": 394.00999999999476,
+      "transferMs": 7963.140599999999,
+      "mbps": 27.14627944657916,
+      "repeatFirstMs": 218.7306000000026,
+      "repeatMs": 7729.0028999999995,
+      "repeatMbps": 27.968632279850745,
+      "spent": 30,
+      "durationMs": 30000,
+      "frames": 750,
+      "frameDelta": 0,
+      "inputs": {
+        "zvid": "50ed945e938f8cb8e6a6e933de2cda2ef27de2d35ac4d468c97be0c137e2f762",
+        "json2video": "18c13d787ce8aa30170668ec14019895182be48105de1ee2aaa8dc59779d007f"
+      }
+    },
+    {
+      "pair": "extended-1",
+      "name": "extended",
+      "seconds": 60,
+      "trial": 1,
+      "provider": "zvid",
+      "kind": "primary",
+      "first": "json2video",
+      "utc": "2026-12-29T12:09:28.724Z",
+      "status": "completed",
+      "reads": 4,
+      "hash": "b3fe8e33e300c06a9aed75ae6a4fdeaf08cc3e091b131857b37975e321a73120",
+      "width": 1920,
+      "height": 1080,
+      "codec": "h264",
+      "fps": "25/1",
+      "pixelFormat": "yuv420p",
+      "audio": "aac",
+      "audioRate": 48000,
+      "audioSeconds": 60,
+      "firstFrameMs": 0,
+      "lastFrameMs": 59960,
+      "irregularGaps": 0,
+      "minGapMs": 39.99999999999636,
+      "maxGapMs": 40.000000000007276,
+      "cuts": [
+        {
+          "frame": 125,
+          "strongest": 125,
+          "offset": 0,
+          "change": [
+            0.7158564814814815,
+            0.5929783950617284,
+            0.8532021604938271,
+            0.5239197530864198,
+            75.79128086419753,
+            1.566358024691358,
+            2.26195987654321,
+            1.6433256172839505,
+            2.203317901234568
+          ]
+        },
+        {
+          "frame": 250,
+          "strongest": 250,
+          "offset": 0,
+          "change": [
+            2.1871141975308643,
+            1.5135030864197532,
+            2.255979938271605,
+            1.5343364197530864,
+            45.904513888888886,
+            0.5887345679012346,
+            0.6489197530864198,
+            0.6759259259259259,
+            0.6251929012345679
+          ]
+        },
+        {
+          "frame": 375,
+          "strongest": 375,
+          "offset": 0,
+          "change": [
+            0.4834104938271605,
+            0.4807098765432099,
+            0.4976851851851852,
+            0.5113811728395061,
+            117.80536265432099,
+            0.3755787037037037,
+            0.35204475308641975,
+            0.34510030864197533,
+            0.4002700617283951
+          ]
+        },
+        {
+          "frame": 500,
+          "strongest": 500,
+          "offset": 0,
+          "change": [
+            0.44753086419753085,
+            0.5071373456790124,
+            0.4799382716049383,
+            0.4380787037037037,
+            91.72183641975309,
+            0.4903549382716049,
+            0.47955246913580246,
+            0.7067901234567902,
+            0.5322145061728395
+          ]
+        },
+        {
+          "frame": 625,
+          "strongest": 625,
+          "offset": 0,
+          "change": [
+            0.6786265432098766,
+            0.5081018518518519,
+            0.6846064814814815,
+            0.4747299382716049,
+            49.37249228395062,
+            0.22145061728395063,
+            0.27565586419753085,
+            0.2523148148148148,
+            0.22164351851851852
+          ]
+        },
+        {
+          "frame": 750,
+          "strongest": 750,
+          "offset": 0,
+          "change": [
+            0.3900462962962963,
+            0.3368055555555556,
+            0.40084876543209874,
+            0.32600308641975306,
+            78.60763888888889,
+            0.44483024691358025,
+            0.49382716049382713,
+            0.9670138888888888,
+            0.519483024691358
+          ]
+        },
+        {
+          "frame": 875,
+          "strongest": 875,
+          "offset": 0,
+          "change": [
+            0.6383101851851852,
+            0.5027006172839507,
+            0.48726851851851855,
+            1.0001929012345678,
+            86.3636188271605,
+            1.6217206790123457,
+            2.3792438271604937,
+            1.685956790123457,
+            2.4444444444444446
+          ]
+        },
+        {
+          "frame": 1000,
+          "strongest": 1000,
+          "offset": 0,
+          "change": [
+            3.450617283950617,
+            2.4427083333333335,
+            3.3472222222222223,
+            2.279320987654321,
+            46.46199845679013,
+            0.4693287037037037,
+            0.4699074074074074,
+            0.42843364197530864,
+            0.5196759259259259
+          ]
+        },
+        {
+          "frame": 1125,
+          "strongest": 1125,
+          "offset": 0,
+          "change": [
+            0.7175925925925926,
+            0.7455632716049383,
+            0.7038966049382716,
+            0.6599151234567902,
+            114.48572530864197,
+            0.4052854938271605,
+            0.4207175925925926,
+            0.4047067901234568,
+            0.4378858024691358
+          ]
+        },
+        {
+          "frame": 1250,
+          "strongest": 1250,
+          "offset": 0,
+          "change": [
+            0.5063657407407407,
+            0.5405092592592593,
+            0.6003086419753086,
+            0.5036651234567902,
+            97.10802469135803,
+            0.6099537037037037,
+            0.4542824074074074,
+            0.6711033950617284,
+            0.5339506172839507
+          ]
+        },
+        {
+          "frame": 1375,
+          "strongest": 1375,
+          "offset": 0,
+          "change": [
+            0.7274305555555556,
+            0.5059799382716049,
+            0.5271990740740741,
+            0.7199074074074074,
+            42.70698302469136,
+            0.3273533950617284,
+            0.38117283950617287,
+            0.35628858024691357,
+            0.3487654320987654
+          ]
+        }
+      ],
+      "darkFrames": [
+        2,
+        3,
+        4,
+        5,
+        1491,
+        1492,
+        1493,
+        1494,
+        1495,
+        1496
+      ],
+      "silentFrames": [],
+      "reusedId": false,
+      "ackMs": 414.1779000000097,
+      "notifyMs": 72040.84509999998,
+      "waitRatio": 1.2006807516666662,
+      "mib": 39.796852111816406,
+      "averageMbps": 5.5640032,
+      "durationErrorMs": 0,
+      "observedMs": 72447.13020000001,
+      "providerMs": 71565,
+      "pickupMs": 85087.6065,
+      "deliveries": 1,
+      "bytes": 41730024,
+      "firstMs": 297.9182000000146,
+      "transferMs": 12639.109999999986,
+      "mbps": 26.413267389871624,
+      "repeatFirstMs": 195.67370000004303,
+      "repeatMs": 14307.354200000002,
+      "repeatMbps": 23.33346804260986,
+      "spent": 60,
+      "durationMs": 60000,
+      "frames": 1500,
+      "frameDelta": 0,
+      "inputs": {
+        "zvid": "6dc81e43088cdb2f47896eee89228743b771dbf965add606cf350fb9b4955df0",
+        "json2video": "ea328b11d42e39fd65cce7bb63d7a4d27e7c459f8a1f7df2e7a0defd03d37dea"
+      }
+    },
+    {
+      "pair": "product-baseline",
+      "name": "product",
+      "seconds": 15,
+      "trial": "baseline",
+      "provider": "zvid",
+      "kind": "baseline",
+      "first": "zvid",
+      "utc": "2026-12-29T12:11:10.148Z",
+      "status": "completed",
+      "reads": 1,
+      "hash": "2a4426a88e91f6ea5ce452082601f39973cd482351b39dc5044407286811c993",
+      "width": 1080,
+      "height": 1920,
+      "codec": "h264",
+      "fps": "25/1",
+      "pixelFormat": "yuv420p",
+      "firstFrameMs": 0,
+      "lastFrameMs": 14960,
+      "irregularGaps": 0,
+      "minGapMs": 39.99999999999909,
+      "maxGapMs": 40.00000000000091,
+      "cuts": [
+        {
+          "frame": 125,
+          "strongest": 125,
+          "offset": 0,
+          "change": [
+            0.1693672839506173,
+            0.09818672839506173,
+            0.0626929012345679,
+            0.06095679012345679,
+            7.057677469135802,
+            0.011959876543209876,
+            0.012345679012345678,
+            0.049575617283950615,
+            0.09664351851851852
+          ]
+        },
+        {
+          "frame": 250,
+          "strongest": 247,
+          "offset": -3,
+          "change": [
+            0.08449074074074074,
+            0.0933641975308642,
+            0.047260802469135804,
+            0.01408179012345679,
+            0.08680555555555555,
+            0.012152777777777778,
+            0.004243827160493827,
+            0.025848765432098766,
+            0.03375771604938271
+          ]
+        }
+      ],
+      "cardChanges": [
+        {
+          "frame": 125,
+          "peak": 43,
+          "offset": 0
+        },
+        {
+          "frame": 250,
+          "peak": 62,
+          "offset": 0
+        }
+      ],
+      "darkFrames": [],
+      "reusedId": false,
+      "ackMs": 188.454000000027,
+      "notifyMs": 10425.713999999978,
+      "waitRatio": 0.6950475999999985,
+      "mib": 0.27602672576904297,
+      "averageMbps": 0.15436533333333333,
+      "durationErrorMs": 0,
+      "observedMs": 10758.992700000003,
+      "providerMs": 10185,
+      "pickupMs": 11287.816200000001,
+      "deliveries": 1,
+      "bytes": 289435,
+      "firstMs": 364.617200000037,
+      "transferMs": 527.9453000000212,
+      "mbps": 4.385833153548117,
+      "repeatFirstMs": 176.5584000000381,
+      "repeatMs": 323.1230000000214,
+      "repeatMbps": 7.16593990523685,
+      "spent": 15,
+      "durationMs": 15000,
+      "frames": 375,
+      "frameDelta": 0,
+      "inputs": {
+        "zvid": "99cfe4f01793bf64916dbdf484aabc802c7824d659a276e5464e26c586a9d1f9",
+        "json2video": "1fd14628c5a6f603ff2c2063b2ecf3325c0747dbb13119c8b556e9feca399d90"
+      }
+    },
+    {
+      "pair": "product-repeat",
+      "name": "product",
+      "seconds": 15,
+      "trial": "repeat",
+      "provider": "zvid",
+      "kind": "repeat",
+      "first": "json2video",
+      "utc": "2026-12-29T12:11:56.510Z",
+      "status": "completed",
+      "reads": 1,
+      "hash": "2a4426a88e91f6ea5ce452082601f39973cd482351b39dc5044407286811c993",
+      "width": 1080,
+      "height": 1920,
+      "codec": "h264",
+      "fps": "25/1",
+      "pixelFormat": "yuv420p",
+      "firstFrameMs": 0,
+      "lastFrameMs": 14960,
+      "irregularGaps": 0,
+      "minGapMs": 39.99999999999909,
+      "maxGapMs": 40.00000000000091,
+      "cuts": [
+        {
+          "frame": 125,
+          "strongest": 125,
+          "offset": 0,
+          "change": [
+            0.1693672839506173,
+            0.09818672839506173,
+            0.0626929012345679,
+            0.06095679012345679,
+            7.057677469135802,
+            0.011959876543209876,
+            0.012345679012345678,
+            0.049575617283950615,
+            0.09664351851851852
+          ]
+        },
+        {
+          "frame": 250,
+          "strongest": 247,
+          "offset": -3,
+          "change": [
+            0.08449074074074074,
+            0.0933641975308642,
+            0.047260802469135804,
+            0.01408179012345679,
+            0.08680555555555555,
+            0.012152777777777778,
+            0.004243827160493827,
+            0.025848765432098766,
+            0.03375771604938271
+          ]
+        }
+      ],
+      "cardChanges": [
+        {
+          "frame": 125,
+          "peak": 43,
+          "offset": 0
+        },
+        {
+          "frame": 250,
+          "peak": 62,
+          "offset": 0
+        }
+      ],
+      "darkFrames": [],
+      "reusedId": false,
+      "ackMs": 353.3083999999799,
+      "notifyMs": 10464.855099999986,
+      "waitRatio": 0.6976570066666657,
+      "mib": 0.27602672576904297,
+      "averageMbps": 0.15436533333333333,
+      "durationErrorMs": 0,
+      "observedMs": 10818.415999999968,
+      "providerMs": 10051,
+      "pickupMs": 11260.358899999992,
+      "deliveries": 1,
+      "bytes": 289435,
+      "firstMs": 285.88020000001416,
+      "transferMs": 441.0825000000186,
+      "mbps": 5.249539485243469,
+      "repeatFirstMs": 199.75900000002002,
+      "repeatMs": 351.7858000000124,
+      "repeatMbps": 6.582073523149367,
+      "spent": 15,
+      "durationMs": 15000,
+      "frames": 375,
+      "frameDelta": 0,
+      "inputs": {
+        "zvid": "99cfe4f01793bf64916dbdf484aabc802c7824d659a276e5464e26c586a9d1f9",
+        "json2video": "1fd14628c5a6f603ff2c2063b2ecf3325c0747dbb13119c8b556e9feca399d90"
+      }
+    },
+    {
+      "pair": "product-edit",
+      "name": "product",
+      "seconds": 15,
+      "trial": "edit",
+      "provider": "zvid",
+      "kind": "edit",
+      "first": "zvid",
+      "utc": "2026-12-29T12:12:16.116Z",
+      "status": "completed",
+      "reads": 1,
+      "hash": "1bf2e9aad1c60ded42bd91e1a6917cc9241d4c45fb1a228e27a1709cf3880201",
+      "width": 1080,
+      "height": 1920,
+      "codec": "h264",
+      "fps": "25/1",
+      "pixelFormat": "yuv420p",
+      "firstFrameMs": 0,
+      "lastFrameMs": 14960,
+      "irregularGaps": 0,
+      "minGapMs": 39.99999999999909,
+      "maxGapMs": 40.00000000000091,
+      "cuts": [
+        {
+          "frame": 125,
+          "strongest": 125,
+          "offset": 0,
+          "change": [
+            0.1693672839506173,
+            0.09818672839506173,
+            0.0626929012345679,
+            0.06095679012345679,
+            7.057677469135802,
+            0.011959876543209876,
+            0.012345679012345678,
+            0.049575617283950615,
+            0.09664351851851852
+          ]
+        },
+        {
+          "frame": 250,
+          "strongest": 247,
+          "offset": -3,
+          "change": [
+            0.08449074074074074,
+            0.0933641975308642,
+            0.047260802469135804,
+            0.01408179012345679,
+            0.08699845679012345,
+            0.011381172839506173,
+            0.003472222222222222,
+            0.024305555555555556,
+            0.03298611111111111
+          ]
+        }
+      ],
+      "cardChanges": [
+        {
+          "frame": 125,
+          "peak": 43,
+          "offset": 0
+        },
+        {
+          "frame": 250,
+          "peak": 62,
+          "offset": 0
+        }
+      ],
+      "darkFrames": [],
+      "reusedId": false,
+      "ackMs": 348.179599999974,
+      "notifyMs": 10880.799300000013,
+      "waitRatio": 0.7253866200000009,
+      "mib": 0.27603626251220703,
+      "averageMbps": 0.15437066666666666,
+      "durationErrorMs": 0,
+      "observedMs": 11328.617599999998,
+      "providerMs": 10461,
+      "pickupMs": 11839.138199999987,
+      "deliveries": 1,
+      "bytes": 289445,
+      "firstMs": 358.43270000000484,
+      "transferMs": 508.43390000000363,
+      "mbps": 4.5542989954052695,
+      "repeatFirstMs": 206.52290000003995,
+      "repeatMs": 371.6211000000476,
+      "repeatMbps": 6.230970200561011,
+      "spent": 15,
+      "durationMs": 15000,
+      "frames": 375,
+      "frameDelta": 0,
+      "inputs": {
+        "zvid": "d72353eb830089d605a396f3523e1aabfacaa772aa1eb82b823bd0aa10b7952b",
+        "json2video": "977ed9ec25a2b30024d164fa480236fbb604c9acba53a241ed2fa47ad08ec106"
+      }
+    },
+    {
+      "pair": "precision-2",
+      "name": "precision",
+      "seconds": 10,
+      "trial": 2,
+      "provider": "zvid",
+      "kind": "primary",
+      "first": "json2video",
+      "utc": "2026-12-29T12:13:00.360Z",
+      "status": "completed",
+      "reads": 1,
+      "hash": "3991df1bfe80073130ade1bbb17285ddbca715780329b756c2d3e9f91e792629",
+      "width": 1920,
+      "height": 1080,
+      "codec": "h264",
+      "fps": "25/1",
+      "pixelFormat": "yuv420p",
+      "audio": "aac",
+      "audioRate": 48000,
+      "audioSeconds": 10,
+      "firstFrameMs": 0,
+      "lastFrameMs": 9960,
+      "irregularGaps": 0,
+      "minGapMs": 39.99999999999909,
+      "maxGapMs": 40.00000000000091,
+      "markers": [
+        {
+          "target": 25,
+          "audioMs": 1000,
+          "frame": 25,
+          "ms": 1000,
+          "frames": 2,
+          "frameError": 0,
+          "audioMinusVideoMs": 0
+        },
+        {
+          "target": 125,
+          "audioMs": 5000,
+          "frame": 125,
+          "ms": 5000,
+          "frames": 2,
+          "frameError": 0,
+          "audioMinusVideoMs": 0
+        },
+        {
+          "target": 225,
+          "audioMs": 9000,
+          "frame": 225,
+          "ms": 9000,
+          "frames": 2,
+          "frameError": 0,
+          "audioMinusVideoMs": 0
+        }
+      ],
+      "flashCount": 3,
+      "edgeX": [
+        1920,
+        1901,
+        1882,
+        1863,
+        1844,
+        1825,
+        1805,
+        1786,
+        1767,
+        1748,
+        1729,
+        1709,
+        1690,
+        1671,
+        1652,
+        1633,
+        1613,
+        1594,
+        1575,
+        1556,
+        1537,
+        1517,
+        1498,
+        1479,
+        1460,
+        1441,
+        1421,
+        1402,
+        1383,
+        1364,
+        1345,
+        1325,
+        1306,
+        1287,
+        1268,
+        1249,
+        1229,
+        1210,
+        1191,
+        1172,
+        1153,
+        1133,
+        1114,
+        1095,
+        1076,
+        1057,
+        1037,
+        1018,
+        999,
+        980,
+        961,
+        941,
+        922,
+        903,
+        884,
+        865,
+        845,
+        826,
+        807,
+        788,
+        768,
+        749,
+        730,
+        711,
+        692,
+        673,
+        653,
+        634,
+        615,
+        596,
+        577,
+        557,
+        538,
+        519,
+        500,
+        481,
+        461,
+        442,
+        423,
+        404,
+        384,
+        365,
+        346,
+        327,
+        308,
+        288,
+        269,
+        250,
+        231,
+        212,
+        193,
+        173,
+        154,
+        135,
+        116,
+        97,
+        77,
+        58,
+        39,
+        20,
+        0
+      ],
+      "stepPixels": {
+        "n": 100,
+        "values": [
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          20
+        ],
+        "median": 19,
+        "min": 19,
+        "max": 20
+      },
+      "reusedId": false,
+      "ackMs": 342.1972999999998,
+      "notifyMs": 7462.017400000012,
+      "waitRatio": 0.7462017400000012,
+      "mib": 0.04744911193847656,
+      "averageMbps": 0.0398032,
+      "durationErrorMs": 0,
+      "observedMs": 7790.664999999979,
+      "providerMs": 7046,
+      "pickupMs": 8099.960699999996,
+      "deliveries": 1,
+      "bytes": 49754,
+      "firstMs": 279.0252000000328,
+      "transferMs": 308.5641000000178,
+      "mbps": 1.2899491548108708,
+      "repeatFirstMs": 193.50170000002254,
+      "repeatMs": 205.4650000000256,
+      "repeatMbps": 1.9372253181804704,
+      "spent": 10,
+      "durationMs": 10000,
+      "frames": 250,
+      "frameDelta": 0,
+      "staticSteps": 0,
+      "backwardSteps": 0,
+      "maxPositionErrorPx": 1,
+      "maxSyncErrorMs": 0,
+      "driftMs": 0,
+      "inputs": {
+        "zvid": "0f06f97dfdd274261c796a833511ffbf36ebcdcf4008bc1954e1e2011e8a39c8",
+        "json2video": "83d69abc85e1cd3336771fb606a3ab132c85a1d98abb92531a1f592af5201f8d"
+      }
+    },
+    {
+      "pair": "product-2",
+      "name": "product",
+      "seconds": 15,
+      "trial": 2,
+      "provider": "zvid",
+      "kind": "primary",
+      "first": "zvid",
+      "utc": "2026-12-29T12:13:23.521Z",
+      "status": "completed",
+      "reads": 1,
+      "hash": "bae7c885953a286b9c07c210bb477172f61c596bdbfa64fffbe3a0e5de204326",
+      "width": 1080,
+      "height": 1920,
+      "codec": "h264",
+      "fps": "25/1",
+      "pixelFormat": "yuv420p",
+      "firstFrameMs": 0,
+      "lastFrameMs": 14960,
+      "irregularGaps": 0,
+      "minGapMs": 39.99999999999909,
+      "maxGapMs": 40.00000000000091,
+      "cuts": [
+        {
+          "frame": 125,
+          "strongest": 125,
+          "offset": 0,
+          "change": [
+            0.16801697530864199,
+            0.09760802469135803,
+            0.061921296296296294,
+            0.058834876543209874,
+            7.054976851851852,
+            0.010802469135802469,
+            0.011188271604938271,
+            0.04822530864197531,
+            0.09510030864197531
+          ]
+        },
+        {
+          "frame": 250,
+          "strongest": 247,
+          "offset": -3,
+          "change": [
+            0.08410493827160494,
+            0.0935570987654321,
+            0.047260802469135804,
+            0.013888888888888888,
+            0.08449074074074074,
+            0.01099537037037037,
+            0.004050925925925926,
+            0.025848765432098766,
+            0.03433641975308642
+          ]
+        }
+      ],
+      "cardChanges": [
+        {
+          "frame": 125,
+          "peak": 43,
+          "offset": 0
+        },
+        {
+          "frame": 250,
+          "peak": 62,
+          "offset": 0
+        }
+      ],
+      "darkFrames": [],
+      "reusedId": false,
+      "ackMs": 341.9499000000069,
+      "notifyMs": 11806.46120000002,
+      "waitRatio": 0.7870974133333346,
+      "mib": 0.2718620300292969,
+      "averageMbps": 0.15203626666666667,
+      "durationErrorMs": 0,
+      "observedMs": 12169.31309999997,
+      "providerMs": 11420,
+      "pickupMs": 12592.405399999989,
+      "deliveries": 1,
+      "bytes": 285068,
+      "firstMs": 268.73810000001686,
+      "transferMs": 422.09679999999935,
+      "mbps": 5.402893364744777,
+      "repeatFirstMs": 178.92850000003818,
+      "repeatMs": 337.08150000002934,
+      "repeatMbps": 6.765556697711982,
+      "spent": 15,
+      "durationMs": 15000,
+      "frames": 375,
+      "frameDelta": 0,
+      "inputs": {
+        "zvid": "3347a24b1386870133c28a280f2eed8781e87d48131bf666d018fa23a957f03b",
+        "json2video": "443fa8377bec9fb5fe6bfa3eec9d0c0528120e7df255c7c4c741e76140221e96"
+      }
+    },
+    {
+      "pair": "montage-2",
+      "name": "montage",
+      "seconds": 30,
+      "trial": 2,
+      "provider": "zvid",
+      "kind": "primary",
+      "first": "json2video",
+      "utc": "2026-12-29T12:15:00.621Z",
+      "status": "completed",
+      "reads": 3,
+      "hash": "73eb188402c1cea724f905fab89ececc6f6d924ad2b2ae126a2ab251fe6eaa0a",
+      "width": 1920,
+      "height": 1080,
+      "codec": "h264",
+      "fps": "25/1",
+      "pixelFormat": "yuv420p",
+      "audio": "aac",
+      "audioRate": 48000,
+      "audioSeconds": 30,
+      "firstFrameMs": 0,
+      "lastFrameMs": 29960,
+      "irregularGaps": 0,
+      "minGapMs": 39.99999999999818,
+      "maxGapMs": 40.00000000000364,
+      "cuts": [
+        {
+          "frame": 250,
+          "strongest": 250,
+          "offset": 0,
+          "change": [
+            2.2330246913580245,
+            1.5219907407407407,
+            2.271219135802469,
+            1.5476466049382716,
+            46.60706018518518,
+            12.255015432098766,
+            11.6875,
+            11.99826388888889,
+            11.401813271604938,
+            12.165702160493828,
+            11.692322530864198,
+            11.918788580246913,
+            11.411072530864198,
+            12.318094135802468,
+            11.931327160493828,
+            0.41570216049382713,
+            0.11323302469135803,
+            0.40914351851851855,
+            0.4504243827160494
+          ]
+        },
+        {
+          "frame": 500,
+          "strongest": 500,
+          "offset": 0,
+          "change": [
+            0.6678240740740741,
+            0.5084876543209876,
+            0.6763117283950617,
+            0.470679012345679,
+            49.364583333333336,
+            6.548611111111111,
+            6.315586419753086,
+            7.02295524691358,
+            8.482060185185185,
+            9.853780864197532,
+            10.324652777777779,
+            9.652199074074074,
+            9.783179012345679,
+            9.706404320987655,
+            8.68383487654321,
+            0.5044367283950617,
+            0.5408950617283951,
+            1.0675154320987654,
+            0.5866126543209876
+          ]
+        }
+      ],
+      "darkFrames": [],
+      "silentFrames": [],
+      "reusedId": false,
+      "ackMs": 465.49560000002384,
+      "notifyMs": 37346.16579999996,
+      "waitRatio": 1.244872193333332,
+      "mib": 25.77878761291504,
+      "averageMbps": 7.208271466666667,
+      "durationErrorMs": 0,
+      "observedMs": 37722.95929999999,
+      "providerMs": 36786,
+      "pickupMs": 46085.06700000004,
+      "deliveries": 1,
+      "bytes": 27031018,
+      "firstMs": 389.5039000000106,
+      "transferMs": 8361.296900000074,
+      "mbps": 25.86299070422892,
+      "repeatFirstMs": 199.21239999996033,
+      "repeatMs": 9635.852500000037,
+      "repeatMbps": 22.44203551268548,
+      "spent": 30,
+      "durationMs": 30000,
+      "frames": 750,
+      "frameDelta": 0,
+      "inputs": {
+        "zvid": "da355eb05f7d0997a4402476b07b624091266814515b21cbbfa8e2ca256875c2",
+        "json2video": "b054126da666c1fcd7d807c00364cb7a1e32eb99df8d818da3478508736a44d7"
+      }
+    },
+    {
+      "pair": "precision-3",
+      "name": "precision",
+      "seconds": 10,
+      "trial": 3,
+      "provider": "zvid",
+      "kind": "primary",
+      "first": "zvid",
+      "utc": "2026-12-29T12:16:06.481Z",
+      "status": "completed",
+      "reads": 1,
+      "hash": "cef55a486f053a8a4c7b78df7191acd15bb5f29f2f5be3c6e2d6a89ed7006497",
+      "width": 1920,
+      "height": 1080,
+      "codec": "h264",
+      "fps": "25/1",
+      "pixelFormat": "yuv420p",
+      "audio": "aac",
+      "audioRate": 48000,
+      "audioSeconds": 10,
+      "firstFrameMs": 0,
+      "lastFrameMs": 9960,
+      "irregularGaps": 0,
+      "minGapMs": 39.99999999999909,
+      "maxGapMs": 40.00000000000091,
+      "markers": [
+        {
+          "target": 25,
+          "audioMs": 1000,
+          "frame": 25,
+          "ms": 1000,
+          "frames": 2,
+          "frameError": 0,
+          "audioMinusVideoMs": 0
+        },
+        {
+          "target": 125,
+          "audioMs": 5000,
+          "frame": 125,
+          "ms": 5000,
+          "frames": 2,
+          "frameError": 0,
+          "audioMinusVideoMs": 0
+        },
+        {
+          "target": 225,
+          "audioMs": 9000,
+          "frame": 225,
+          "ms": 9000,
+          "frames": 2,
+          "frameError": 0,
+          "audioMinusVideoMs": 0
+        }
+      ],
+      "flashCount": 3,
+      "edgeX": [
+        1920,
+        1901,
+        1882,
+        1863,
+        1844,
+        1825,
+        1805,
+        1786,
+        1767,
+        1748,
+        1729,
+        1709,
+        1690,
+        1671,
+        1652,
+        1633,
+        1613,
+        1594,
+        1575,
+        1556,
+        1537,
+        1517,
+        1498,
+        1479,
+        1460,
+        1441,
+        1421,
+        1402,
+        1383,
+        1364,
+        1345,
+        1325,
+        1306,
+        1287,
+        1268,
+        1249,
+        1229,
+        1210,
+        1191,
+        1172,
+        1153,
+        1133,
+        1114,
+        1095,
+        1076,
+        1057,
+        1037,
+        1018,
+        999,
+        980,
+        961,
+        941,
+        922,
+        903,
+        884,
+        865,
+        845,
+        826,
+        807,
+        788,
+        768,
+        749,
+        730,
+        711,
+        692,
+        673,
+        653,
+        634,
+        615,
+        596,
+        577,
+        557,
+        538,
+        519,
+        500,
+        481,
+        461,
+        442,
+        423,
+        404,
+        384,
+        365,
+        346,
+        327,
+        308,
+        288,
+        269,
+        250,
+        231,
+        212,
+        193,
+        173,
+        154,
+        135,
+        116,
+        97,
+        77,
+        58,
+        39,
+        20,
+        0
+      ],
+      "stepPixels": {
+        "n": 100,
+        "values": [
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          20
+        ],
+        "median": 19,
+        "min": 19,
+        "max": 20
+      },
+      "reusedId": false,
+      "ackMs": 335.22549999994226,
+      "notifyMs": 6482.79859999998,
+      "waitRatio": 0.648279859999998,
+      "mib": 0.04723930358886719,
+      "averageMbps": 0.0396272,
+      "durationErrorMs": 0,
+      "observedMs": 6914.039199999999,
+      "providerMs": 6089,
+      "pickupMs": 7206.027899999986,
+      "deliveries": 1,
+      "bytes": 49534,
+      "firstMs": 263.9440000000177,
+      "transferMs": 291.11230000003707,
+      "mbps": 1.3612341354176705,
+      "repeatFirstMs": 232.1537000000244,
+      "repeatMs": 245.35470000002533,
+      "repeatMbps": 1.6150984676468765,
+      "spent": 10,
+      "durationMs": 10000,
+      "frames": 250,
+      "frameDelta": 0,
+      "staticSteps": 0,
+      "backwardSteps": 0,
+      "maxPositionErrorPx": 1,
+      "maxSyncErrorMs": 0,
+      "driftMs": 0,
+      "inputs": {
+        "zvid": "38eac04b5c8ac4f2b9f7b1b6d9682ebb292545fe0f2f23aa07100cb6f818eb46",
+        "json2video": "3370f75a5eb940a38be693b6393294a785a53c568edbc00b07c7d6ea99bf0a8d"
+      }
+    },
+    {
+      "pair": "product-3",
+      "name": "product",
+      "seconds": 15,
+      "trial": 3,
+      "provider": "zvid",
+      "kind": "primary",
+      "first": "json2video",
+      "utc": "2026-12-29T12:16:48.596Z",
+      "status": "completed",
+      "reads": 1,
+      "hash": "6691e638ef50ebf00e161e28e890d598bd353e53edfc9222a9f8d28de4f7105a",
+      "width": 1080,
+      "height": 1920,
+      "codec": "h264",
+      "fps": "25/1",
+      "pixelFormat": "yuv420p",
+      "firstFrameMs": 0,
+      "lastFrameMs": 14960,
+      "irregularGaps": 0,
+      "minGapMs": 39.99999999999909,
+      "maxGapMs": 40.00000000000091,
+      "cuts": [
+        {
+          "frame": 125,
+          "strongest": 125,
+          "offset": 0,
+          "change": [
+            0.16859567901234568,
+            0.09220679012345678,
+            0.06732253086419752,
+            0.05652006172839506,
+            7.056327160493828,
+            0.010802469135802469,
+            0.010802469135802469,
+            0.04841820987654321,
+            0.09452160493827161
+          ]
+        },
+        {
+          "frame": 250,
+          "strongest": 247,
+          "offset": -3,
+          "change": [
+            0.08506944444444445,
+            0.09297839506172839,
+            0.047453703703703706,
+            0.01427469135802469,
+            0.08140432098765432,
+            0.012345679012345678,
+            0.004629629629629629,
+            0.02488425925925926,
+            0.034722222222222224
+          ]
+        }
+      ],
+      "cardChanges": [
+        {
+          "frame": 125,
+          "peak": 43,
+          "offset": 0
+        },
+        {
+          "frame": 250,
+          "peak": 62,
+          "offset": 0
+        }
+      ],
+      "darkFrames": [],
+      "reusedId": false,
+      "ackMs": 354.4460999999428,
+      "notifyMs": 10287.298199999961,
+      "waitRatio": 0.6858198799999974,
+      "mib": 0.27399253845214844,
+      "averageMbps": 0.15322773333333334,
+      "durationErrorMs": 0,
+      "observedMs": 10669.21649999998,
+      "providerMs": 9860,
+      "pickupMs": 11128.695899999933,
+      "deliveries": 1,
+      "bytes": 287302,
+      "firstMs": 300.74339999991935,
+      "transferMs": 458.6662999999244,
+      "mbps": 5.011085401304563,
+      "repeatFirstMs": 174.35270000004675,
+      "repeatMs": 331.59860000002664,
+      "repeatMbps": 6.931319975415504,
+      "spent": 15,
+      "durationMs": 15000,
+      "frames": 375,
+      "frameDelta": 0,
+      "inputs": {
+        "zvid": "26dc888c839971c62eb938b1b872fc925b019d77a72a4a7281370d7c45aac2b0",
+        "json2video": "0f1a99214bef6745df934ea4fd9ae291de03eef4525d26f5e143cb0398b732ca"
+      }
+    },
+    {
+      "pair": "montage-3",
+      "name": "montage",
+      "seconds": 30,
+      "trial": 3,
+      "provider": "zvid",
+      "kind": "primary",
+      "first": "zvid",
+      "utc": "2026-12-29T12:17:33.159Z",
+      "status": "completed",
+      "reads": 3,
+      "hash": "19211e28983d30ab93bcced261899ecb26698d871b7bf7075187f987e5abe090",
+      "width": 1920,
+      "height": 1080,
+      "codec": "h264",
+      "fps": "25/1",
+      "pixelFormat": "yuv420p",
+      "audio": "aac",
+      "audioRate": 48000,
+      "audioSeconds": 30,
+      "firstFrameMs": 0,
+      "lastFrameMs": 29960,
+      "irregularGaps": 0,
+      "minGapMs": 39.99999999999818,
+      "maxGapMs": 40.00000000000364,
+      "cuts": [
+        {
+          "frame": 250,
+          "strongest": 250,
+          "offset": 0,
+          "change": [
+            2.2330246913580245,
+            1.5219907407407407,
+            2.271219135802469,
+            1.5476466049382716,
+            46.60706018518518,
+            12.255015432098766,
+            11.6875,
+            11.99826388888889,
+            11.401813271604938,
+            12.165702160493828,
+            11.692322530864198,
+            11.918788580246913,
+            11.411072530864198,
+            12.318094135802468,
+            11.931327160493828,
+            0.41570216049382713,
+            0.11323302469135803,
+            0.40914351851851855,
+            0.4504243827160494
+          ]
+        },
+        {
+          "frame": 500,
+          "strongest": 500,
+          "offset": 0,
+          "change": [
+            0.6678240740740741,
+            0.5084876543209876,
+            0.6763117283950617,
+            0.470679012345679,
+            49.364583333333336,
+            6.548611111111111,
+            6.315586419753086,
+            7.02295524691358,
+            8.482060185185185,
+            9.853780864197532,
+            10.324652777777779,
+            9.652199074074074,
+            9.783179012345679,
+            9.706404320987655,
+            8.68383487654321,
+            0.5044367283950617,
+            0.5408950617283951,
+            1.0675154320987654,
+            0.5866126543209876
+          ]
+        }
+      ],
+      "darkFrames": [],
+      "silentFrames": [],
+      "reusedId": false,
+      "ackMs": 328.9566000000341,
+      "notifyMs": 36420.066100000055,
+      "waitRatio": 1.214002203333335,
+      "mib": 25.780890464782715,
+      "averageMbps": 7.2088594666666665,
+      "durationErrorMs": 0,
+      "observedMs": 36794.27720000001,
+      "providerMs": 36022,
+      "pickupMs": 44403.14610000001,
+      "deliveries": 1,
+      "bytes": 27033223,
+      "firstMs": 259.34960000007413,
+      "transferMs": 7607.933500000043,
+      "mbps": 28.42635046691704,
+      "repeatFirstMs": 185.36939999996684,
+      "repeatMs": 7818.287099999958,
+      "repeatMbps": 27.6615301067674,
+      "spent": 30,
+      "durationMs": 30000,
+      "frames": 750,
+      "frameDelta": 0,
+      "inputs": {
+        "zvid": "ff60713cd348b26fd3b5257c3f992a38fb80bd77dd9aebe93aff17c3d3f6b807",
+        "json2video": "6a4d6932c9470f1cddf16317a0a0babd47fd276f769523918112aef61a3ad9f2"
+      }
+    },
+    {
+      "pair": "precision-5",
+      "name": "precision",
+      "seconds": 10,
+      "trial": 5,
+      "provider": "zvid",
+      "kind": "primary",
+      "first": "zvid",
+      "utc": "2026-12-29T12:19:36.679Z",
+      "status": "completed",
+      "reads": 1,
+      "hash": "245a1159fa8d1f3b5d72e0a0e97899379a10bb3c89f2fa20b6b63c2015f27cc2",
+      "width": 1920,
+      "height": 1080,
+      "codec": "h264",
+      "fps": "25/1",
+      "pixelFormat": "yuv420p",
+      "audio": "aac",
+      "audioRate": 48000,
+      "audioSeconds": 10,
+      "firstFrameMs": 0,
+      "lastFrameMs": 9960,
+      "irregularGaps": 0,
+      "minGapMs": 39.99999999999909,
+      "maxGapMs": 40.00000000000091,
+      "markers": [
+        {
+          "target": 25,
+          "audioMs": 1000,
+          "frame": 25,
+          "ms": 1000,
+          "frames": 2,
+          "frameError": 0,
+          "audioMinusVideoMs": 0
+        },
+        {
+          "target": 125,
+          "audioMs": 5000,
+          "frame": 125,
+          "ms": 5000,
+          "frames": 2,
+          "frameError": 0,
+          "audioMinusVideoMs": 0
+        },
+        {
+          "target": 225,
+          "audioMs": 9000,
+          "frame": 225,
+          "ms": 9000,
+          "frames": 2,
+          "frameError": 0,
+          "audioMinusVideoMs": 0
+        }
+      ],
+      "flashCount": 3,
+      "edgeX": [
+        1920,
+        1901,
+        1882,
+        1863,
+        1844,
+        1825,
+        1805,
+        1786,
+        1767,
+        1748,
+        1729,
+        1709,
+        1690,
+        1671,
+        1652,
+        1633,
+        1613,
+        1594,
+        1575,
+        1556,
+        1537,
+        1517,
+        1498,
+        1479,
+        1460,
+        1441,
+        1421,
+        1402,
+        1383,
+        1364,
+        1345,
+        1325,
+        1306,
+        1287,
+        1268,
+        1249,
+        1229,
+        1210,
+        1191,
+        1172,
+        1153,
+        1133,
+        1114,
+        1095,
+        1076,
+        1057,
+        1037,
+        1018,
+        999,
+        980,
+        961,
+        941,
+        922,
+        903,
+        884,
+        865,
+        845,
+        826,
+        807,
+        788,
+        768,
+        749,
+        730,
+        711,
+        692,
+        673,
+        653,
+        634,
+        615,
+        596,
+        577,
+        557,
+        538,
+        519,
+        500,
+        481,
+        461,
+        442,
+        423,
+        404,
+        384,
+        365,
+        346,
+        327,
+        308,
+        288,
+        269,
+        250,
+        231,
+        212,
+        193,
+        173,
+        154,
+        135,
+        116,
+        97,
+        77,
+        58,
+        39,
+        20,
+        0
+      ],
+      "stepPixels": {
+        "n": 100,
+        "values": [
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          20
+        ],
+        "median": 19,
+        "min": 19,
+        "max": 20
+      },
+      "reusedId": false,
+      "ackMs": 361.7429000000702,
+      "notifyMs": 6671.75,
+      "waitRatio": 0.667175,
+      "mib": 0.04723072052001953,
+      "averageMbps": 0.03962,
+      "durationErrorMs": 0,
+      "observedMs": 7064.881400000071,
+      "providerMs": 6231,
+      "pickupMs": 7357.255700000096,
+      "deliveries": 1,
+      "bytes": 49525,
+      "firstMs": 259.9211999999825,
+      "transferMs": 291.52530000009574,
+      "mbps": 1.3590587163442414,
+      "repeatFirstMs": 223.0105999999214,
+      "repeatMs": 237.40669999993406,
+      "repeatMbps": 1.668866127199064,
+      "spent": 10,
+      "durationMs": 10000,
+      "frames": 250,
+      "frameDelta": 0,
+      "staticSteps": 0,
+      "backwardSteps": 0,
+      "maxPositionErrorPx": 1,
+      "maxSyncErrorMs": 0,
+      "driftMs": 0,
+      "inputs": {
+        "zvid": "f435975a1489b3a5bfb55f4892133011fa5b10b905a25a622bae6acd02ea640b",
+        "json2video": "72fe5ffb183b77f8862df561c34a9f0fef2da8a9d14719f0533cd0829ed29152"
+      }
+    },
+    {
+      "pair": "product-5",
+      "name": "product",
+      "seconds": 15,
+      "trial": 5,
+      "provider": "zvid",
+      "kind": "primary",
+      "first": "json2video",
+      "utc": "2026-12-29T12:20:18.746Z",
+      "status": "completed",
+      "reads": 1,
+      "hash": "bde306f240305c15375c0fd99424409e3bc530adac72ff1715fcb93f44c1f9e6",
+      "width": 1080,
+      "height": 1920,
+      "codec": "h264",
+      "fps": "25/1",
+      "pixelFormat": "yuv420p",
+      "firstFrameMs": 0,
+      "lastFrameMs": 14960,
+      "irregularGaps": 0,
+      "minGapMs": 39.99999999999909,
+      "maxGapMs": 40.00000000000091,
+      "cuts": [
+        {
+          "frame": 125,
+          "strongest": 125,
+          "offset": 0,
+          "change": [
+            0.16898148148148148,
+            0.09259259259259259,
+            0.06905864197530864,
+            0.057291666666666664,
+            7.05787037037037,
+            0.011188271604938271,
+            0.011959876543209876,
+            0.04996141975308642,
+            0.09567901234567901
+          ]
+        },
+        {
+          "frame": 250,
+          "strongest": 247,
+          "offset": -3,
+          "change": [
+            0.08506944444444445,
+            0.0935570987654321,
+            0.04822530864197531,
+            0.014853395061728395,
+            0.08429783950617284,
+            0.012345679012345678,
+            0.004050925925925926,
+            0.024498456790123458,
+            0.03568672839506173
+          ]
+        }
+      ],
+      "cardChanges": [
+        {
+          "frame": 125,
+          "peak": 43,
+          "offset": 0
+        },
+        {
+          "frame": 250,
+          "peak": 62,
+          "offset": 0
+        }
+      ],
+      "darkFrames": [],
+      "reusedId": false,
+      "ackMs": 435.9234999999171,
+      "notifyMs": 11093.2108,
+      "waitRatio": 0.7395473866666668,
+      "mib": 0.27523040771484375,
+      "averageMbps": 0.15392,
+      "durationErrorMs": 0,
+      "observedMs": 11491.6473999999,
+      "providerMs": 10611,
+      "pickupMs": 11873.404600000009,
+      "deliveries": 1,
+      "bytes": 288600,
+      "firstMs": 232.62150000000838,
+      "transferMs": 380.7695000000531,
+      "mbps": 6.063510864183392,
+      "repeatFirstMs": 170.42720000003465,
+      "repeatMs": 321.21770000003744,
+      "repeatMbps": 7.187648750363791,
+      "spent": 15,
+      "durationMs": 15000,
+      "frames": 375,
+      "frameDelta": 0,
+      "inputs": {
+        "zvid": "7bd31b2007bdc2b6e836c1289eb67c9049454437d20a35b42c01fe71ebf4c2da",
+        "json2video": "109c31df84a15ccc576e486c2d9a9f0c4a38a738ede9dcb2359eec9af613e92e"
+      }
+    },
+    {
+      "pair": "extended-2",
+      "name": "extended",
+      "seconds": 60,
+      "trial": 2,
+      "provider": "zvid",
+      "kind": "primary",
+      "first": "json2video",
+      "utc": "2026-12-29T12:22:13.308Z",
+      "status": "completed",
+      "reads": 4,
+      "hash": "77300398260f078b72681b037a3f7044c4839ed0bd21939acc4bb11bc9de566e",
+      "width": 1920,
+      "height": 1080,
+      "codec": "h264",
+      "fps": "25/1",
+      "pixelFormat": "yuv420p",
+      "audio": "aac",
+      "audioRate": 48000,
+      "audioSeconds": 60,
+      "firstFrameMs": 0,
+      "lastFrameMs": 59960,
+      "irregularGaps": 0,
+      "minGapMs": 39.99999999999636,
+      "maxGapMs": 40.000000000007276,
+      "cuts": [
+        {
+          "frame": 125,
+          "strongest": 125,
+          "offset": 0,
+          "change": [
+            0.7118055555555556,
+            0.6059027777777778,
+            0.847608024691358,
+            0.5455246913580247,
+            75.80034722222223,
+            1.5698302469135803,
+            2.261766975308642,
+            1.6419753086419753,
+            2.1965663580246915
+          ]
+        },
+        {
+          "frame": 250,
+          "strongest": 250,
+          "offset": 0,
+          "change": [
+            2.1888503086419755,
+            1.5192901234567902,
+            2.252314814814815,
+            1.5335648148148149,
+            45.901234567901234,
+            0.5887345679012346,
+            0.6489197530864198,
+            0.6759259259259259,
+            0.6251929012345679
+          ]
+        },
+        {
+          "frame": 375,
+          "strongest": 375,
+          "offset": 0,
+          "change": [
+            0.4834104938271605,
+            0.4807098765432099,
+            0.4976851851851852,
+            0.5113811728395061,
+            117.80536265432099,
+            0.3755787037037037,
+            0.35204475308641975,
+            0.34510030864197533,
+            0.4002700617283951
+          ]
+        },
+        {
+          "frame": 500,
+          "strongest": 500,
+          "offset": 0,
+          "change": [
+            0.44753086419753085,
+            0.5071373456790124,
+            0.4799382716049383,
+            0.4380787037037037,
+            91.72183641975309,
+            0.4903549382716049,
+            0.47955246913580246,
+            0.7067901234567902,
+            0.5322145061728395
+          ]
+        },
+        {
+          "frame": 625,
+          "strongest": 625,
+          "offset": 0,
+          "change": [
+            0.6786265432098766,
+            0.5081018518518519,
+            0.6846064814814815,
+            0.4747299382716049,
+            49.37249228395062,
+            0.22145061728395063,
+            0.27565586419753085,
+            0.2523148148148148,
+            0.22164351851851852
+          ]
+        },
+        {
+          "frame": 750,
+          "strongest": 750,
+          "offset": 0,
+          "change": [
+            0.3900462962962963,
+            0.3368055555555556,
+            0.40084876543209874,
+            0.32600308641975306,
+            78.60763888888889,
+            0.44483024691358025,
+            0.49382716049382713,
+            0.9670138888888888,
+            0.519483024691358
+          ]
+        },
+        {
+          "frame": 875,
+          "strongest": 875,
+          "offset": 0,
+          "change": [
+            0.6383101851851852,
+            0.5027006172839507,
+            0.48726851851851855,
+            1.0001929012345678,
+            86.3636188271605,
+            1.6217206790123457,
+            2.3792438271604937,
+            1.685956790123457,
+            2.4444444444444446
+          ]
+        },
+        {
+          "frame": 1000,
+          "strongest": 1000,
+          "offset": 0,
+          "change": [
+            3.450617283950617,
+            2.4427083333333335,
+            3.3472222222222223,
+            2.279320987654321,
+            46.46199845679013,
+            0.4693287037037037,
+            0.4699074074074074,
+            0.42843364197530864,
+            0.5196759259259259
+          ]
+        },
+        {
+          "frame": 1125,
+          "strongest": 1125,
+          "offset": 0,
+          "change": [
+            0.7175925925925926,
+            0.7455632716049383,
+            0.7038966049382716,
+            0.6599151234567902,
+            114.48572530864197,
+            0.4052854938271605,
+            0.4207175925925926,
+            0.4047067901234568,
+            0.4378858024691358
+          ]
+        },
+        {
+          "frame": 1250,
+          "strongest": 1250,
+          "offset": 0,
+          "change": [
+            0.5063657407407407,
+            0.5405092592592593,
+            0.6003086419753086,
+            0.5036651234567902,
+            97.10802469135803,
+            0.6099537037037037,
+            0.4542824074074074,
+            0.6711033950617284,
+            0.5339506172839507
+          ]
+        },
+        {
+          "frame": 1375,
+          "strongest": 1375,
+          "offset": 0,
+          "change": [
+            0.7274305555555556,
+            0.5059799382716049,
+            0.5271990740740741,
+            0.7199074074074074,
+            42.70698302469136,
+            0.3273533950617284,
+            0.38117283950617287,
+            0.35628858024691357,
+            0.3487654320987654
+          ]
+        }
+      ],
+      "darkFrames": [
+        2,
+        3,
+        4,
+        5,
+        1491,
+        1492,
+        1493,
+        1494,
+        1495,
+        1496
+      ],
+      "silentFrames": [],
+      "reusedId": false,
+      "ackMs": 349.8631999999052,
+      "notifyMs": 68227.09449999989,
+      "waitRatio": 1.1371182416666648,
+      "mib": 39.796817779541016,
+      "averageMbps": 5.5639984,
+      "durationErrorMs": 0,
+      "observedMs": 68644.02899999986,
+      "providerMs": 67813,
+      "pickupMs": 81194.7749999999,
+      "deliveries": 1,
+      "bytes": 41729988,
+      "firstMs": 341.9538000000175,
+      "transferMs": 12549.642999999924,
+      "mbps": 26.601545876643822,
+      "repeatFirstMs": 187.589599999832,
+      "repeatMs": 12465.48359999992,
+      "repeatMbps": 26.781143412679324,
+      "spent": 60,
+      "durationMs": 60000,
+      "frames": 1500,
+      "frameDelta": 0,
+      "inputs": {
+        "zvid": "eb05806494158a379f4dc2f195aeeb0d773c7fea581c69674ddf12ec08c1687a",
+        "json2video": "e141939d2ad35f56df0ec04cf9855f65eae722d0662d45a5670cd191f3934a2d"
+      }
+    },
+    {
+      "pair": "extended-3",
+      "name": "extended",
+      "seconds": 60,
+      "trial": 3,
+      "provider": "zvid",
+      "kind": "primary",
+      "first": "zvid",
+      "utc": "2026-12-29T12:23:52.876Z",
+      "status": "completed",
+      "reads": 4,
+      "hash": "6877b1c5198852853c0409cb956298bb8a09db3ff74b8efa51e54d6fedfd1de9",
+      "width": 1920,
+      "height": 1080,
+      "codec": "h264",
+      "fps": "25/1",
+      "pixelFormat": "yuv420p",
+      "audio": "aac",
+      "audioRate": 48000,
+      "audioSeconds": 60,
+      "firstFrameMs": 0,
+      "lastFrameMs": 59960,
+      "irregularGaps": 0,
+      "minGapMs": 39.99999999999636,
+      "maxGapMs": 40.000000000007276,
+      "cuts": [
+        {
+          "frame": 125,
+          "strongest": 125,
+          "offset": 0,
+          "change": [
+            0.7201003086419753,
+            0.5860339506172839,
+            0.8678626543209876,
+            0.5244984567901234,
+            75.7957175925926,
+            1.5686728395061729,
+            2.2542438271604937,
+            1.6452546296296295,
+            2.220293209876543
+          ]
+        },
+        {
+          "frame": 250,
+          "strongest": 250,
+          "offset": 0,
+          "change": [
+            2.1963734567901234,
+            1.5158179012345678,
+            2.2424768518518516,
+            1.5260416666666667,
+            45.90644290123457,
+            0.5887345679012346,
+            0.6489197530864198,
+            0.6759259259259259,
+            0.6251929012345679
+          ]
+        },
+        {
+          "frame": 375,
+          "strongest": 375,
+          "offset": 0,
+          "change": [
+            0.4834104938271605,
+            0.4807098765432099,
+            0.4976851851851852,
+            0.5113811728395061,
+            117.80536265432099,
+            0.3755787037037037,
+            0.35204475308641975,
+            0.34510030864197533,
+            0.4002700617283951
+          ]
+        },
+        {
+          "frame": 500,
+          "strongest": 500,
+          "offset": 0,
+          "change": [
+            0.44753086419753085,
+            0.5071373456790124,
+            0.4799382716049383,
+            0.4380787037037037,
+            91.72183641975309,
+            0.4903549382716049,
+            0.47955246913580246,
+            0.7067901234567902,
+            0.5322145061728395
+          ]
+        },
+        {
+          "frame": 625,
+          "strongest": 625,
+          "offset": 0,
+          "change": [
+            0.6786265432098766,
+            0.5081018518518519,
+            0.6846064814814815,
+            0.4747299382716049,
+            49.37249228395062,
+            0.22145061728395063,
+            0.27565586419753085,
+            0.2523148148148148,
+            0.22164351851851852
+          ]
+        },
+        {
+          "frame": 750,
+          "strongest": 750,
+          "offset": 0,
+          "change": [
+            0.3900462962962963,
+            0.3368055555555556,
+            0.40084876543209874,
+            0.32600308641975306,
+            78.60763888888889,
+            0.44483024691358025,
+            0.49382716049382713,
+            0.9670138888888888,
+            0.519483024691358
+          ]
+        },
+        {
+          "frame": 875,
+          "strongest": 875,
+          "offset": 0,
+          "change": [
+            0.6383101851851852,
+            0.5027006172839507,
+            0.48726851851851855,
+            1.0001929012345678,
+            86.3636188271605,
+            1.6217206790123457,
+            2.3792438271604937,
+            1.685956790123457,
+            2.4444444444444446
+          ]
+        },
+        {
+          "frame": 1000,
+          "strongest": 1000,
+          "offset": 0,
+          "change": [
+            3.450617283950617,
+            2.4427083333333335,
+            3.3472222222222223,
+            2.279320987654321,
+            46.46199845679013,
+            0.4693287037037037,
+            0.4699074074074074,
+            0.42843364197530864,
+            0.5196759259259259
+          ]
+        },
+        {
+          "frame": 1125,
+          "strongest": 1125,
+          "offset": 0,
+          "change": [
+            0.7175925925925926,
+            0.7455632716049383,
+            0.7038966049382716,
+            0.6599151234567902,
+            114.48572530864197,
+            0.4052854938271605,
+            0.4207175925925926,
+            0.4047067901234568,
+            0.4378858024691358
+          ]
+        },
+        {
+          "frame": 1250,
+          "strongest": 1250,
+          "offset": 0,
+          "change": [
+            0.5063657407407407,
+            0.5405092592592593,
+            0.6003086419753086,
+            0.5036651234567902,
+            97.10802469135803,
+            0.6099537037037037,
+            0.4542824074074074,
+            0.6711033950617284,
+            0.5339506172839507
+          ]
+        },
+        {
+          "frame": 1375,
+          "strongest": 1375,
+          "offset": 0,
+          "change": [
+            0.7274305555555556,
+            0.5059799382716049,
+            0.5271990740740741,
+            0.7199074074074074,
+            42.70698302469136,
+            0.3273533950617284,
+            0.38117283950617287,
+            0.35628858024691357,
+            0.3487654320987654
+          ]
+        }
+      ],
+      "darkFrames": [
+        2,
+        3,
+        4,
+        5,
+        1491,
+        1492,
+        1493,
+        1494,
+        1495,
+        1496
+      ],
+      "silentFrames": [],
+      "reusedId": false,
+      "ackMs": 358.9152999999933,
+      "notifyMs": 67788.34950000001,
+      "waitRatio": 1.1298058250000003,
+      "mib": 39.796372413635254,
+      "averageMbps": 5.563936133333334,
+      "durationErrorMs": 0,
+      "observedMs": 68131.94170000008,
+      "providerMs": 67359,
+      "pickupMs": 80074.75150000001,
+      "deliveries": 1,
+      "bytes": 41729521,
+      "firstMs": 328.8800999999512,
+      "transferMs": 11941.794099999825,
+      "mbps": 27.95527750725537,
+      "repeatFirstMs": 182.94590000016615,
+      "repeatMs": 12161.85950000002,
+      "repeatMbps": 27.4494346855429,
+      "spent": 60,
+      "durationMs": 60000,
+      "frames": 1500,
+      "frameDelta": 0,
+      "inputs": {
+        "zvid": "0316c54a732d45e17dd5052b91d0c912e16d8dc7f7009b9f16c295df87ece104",
+        "json2video": "fe5b197e4bf17006049aa0865ae73cd51aa48dc2e7d49778610f76b2ea41550c"
+      }
+    }
+  ],
+  "summary": {
+    "precision": {
+      "ackMs": {
+        "n": 3,
+        "values": [
+          342.1972999999998,
+          335.22549999994226,
+          361.7429000000702
+        ],
+        "median": 342.1972999999998,
+        "min": 335.22549999994226,
+        "max": 361.7429000000702
+      },
+      "notifyMs": {
+        "n": 3,
+        "values": [
+          7462.017400000012,
+          6482.79859999998,
+          6671.75
+        ],
+        "median": 6671.75,
+        "min": 6482.79859999998,
+        "max": 7462.017400000012
+      },
+      "waitRatio": {
+        "n": 3,
+        "values": [
+          0.7462017400000012,
+          0.648279859999998,
+          0.667175
+        ],
+        "median": 0.667175,
+        "min": 0.648279859999998,
+        "max": 0.7462017400000012
+      },
+      "mib": {
+        "n": 3,
+        "values": [
+          0.04744911193847656,
+          0.04723930358886719,
+          0.04723072052001953
+        ],
+        "median": 0.04723930358886719,
+        "min": 0.04723072052001953,
+        "max": 0.04744911193847656
+      },
+      "averageMbps": {
+        "n": 3,
+        "values": [
+          0.0398032,
+          0.0396272,
+          0.03962
+        ],
+        "median": 0.0396272,
+        "min": 0.03962,
+        "max": 0.0398032
+      },
+      "durationErrorMs": {
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "observedMs": {
+        "n": 3,
+        "values": [
+          7790.664999999979,
+          6914.039199999999,
+          7064.881400000071
+        ],
+        "median": 7064.881400000071,
+        "min": 6914.039199999999,
+        "max": 7790.664999999979
+      },
+      "providerMs": {
+        "n": 3,
+        "values": [
+          7046,
+          6089,
+          6231
+        ],
+        "median": 6231,
+        "min": 6089,
+        "max": 7046
+      },
+      "pickupMs": {
+        "n": 3,
+        "values": [
+          8099.960699999996,
+          7206.027899999986,
+          7357.255700000096
+        ],
+        "median": 7357.255700000096,
+        "min": 7206.027899999986,
+        "max": 8099.960699999996
+      },
+      "deliveries": {
+        "n": 3,
+        "values": [
+          1,
+          1,
+          1
+        ],
+        "median": 1,
+        "min": 1,
+        "max": 1
+      },
+      "bytes": {
+        "n": 3,
+        "values": [
+          49754,
+          49534,
+          49525
+        ],
+        "median": 49534,
+        "min": 49525,
+        "max": 49754
+      },
+      "firstMs": {
+        "n": 3,
+        "values": [
+          279.0252000000328,
+          263.9440000000177,
+          259.9211999999825
+        ],
+        "median": 263.9440000000177,
+        "min": 259.9211999999825,
+        "max": 279.0252000000328
+      },
+      "transferMs": {
+        "n": 3,
+        "values": [
+          308.5641000000178,
+          291.11230000003707,
+          291.52530000009574
+        ],
+        "median": 291.52530000009574,
+        "min": 291.11230000003707,
+        "max": 308.5641000000178
+      },
+      "mbps": {
+        "n": 3,
+        "values": [
+          1.2899491548108708,
+          1.3612341354176705,
+          1.3590587163442414
+        ],
+        "median": 1.3590587163442414,
+        "min": 1.2899491548108708,
+        "max": 1.3612341354176705
+      },
+      "repeatFirstMs": {
+        "n": 3,
+        "values": [
+          193.50170000002254,
+          232.1537000000244,
+          223.0105999999214
+        ],
+        "median": 223.0105999999214,
+        "min": 193.50170000002254,
+        "max": 232.1537000000244
+      },
+      "repeatMs": {
+        "n": 3,
+        "values": [
+          205.4650000000256,
+          245.35470000002533,
+          237.40669999993406
+        ],
+        "median": 237.40669999993406,
+        "min": 205.4650000000256,
+        "max": 245.35470000002533
+      },
+      "repeatMbps": {
+        "n": 3,
+        "values": [
+          1.9372253181804704,
+          1.6150984676468765,
+          1.668866127199064
+        ],
+        "median": 1.668866127199064,
+        "min": 1.6150984676468765,
+        "max": 1.9372253181804704
+      },
+      "spent": {
+        "n": 3,
+        "values": [
+          10,
+          10,
+          10
+        ],
+        "median": 10,
+        "min": 10,
+        "max": 10
+      },
+      "durationMs": {
+        "n": 3,
+        "values": [
+          10000,
+          10000,
+          10000
+        ],
+        "median": 10000,
+        "min": 10000,
+        "max": 10000
+      },
+      "frames": {
+        "n": 3,
+        "values": [
+          250,
+          250,
+          250
+        ],
+        "median": 250,
+        "min": 250,
+        "max": 250
+      },
+      "frameDelta": {
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "irregularGaps": {
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "staticSteps": {
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "backwardSteps": {
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "maxPositionErrorPx": {
+        "n": 3,
+        "values": [
+          1,
+          1,
+          1
+        ],
+        "median": 1,
+        "min": 1,
+        "max": 1
+      },
+      "maxSyncErrorMs": {
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "driftMs": {
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "median": 0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    "product": {
+      "ackMs": {
+        "n": 3,
+        "values": [
+          341.9499000000069,
+          354.4460999999428,
+          435.9234999999171
+        ],
+        "median": 354.4460999999428,
+        "min": 341.9499000000069,
+        "max": 435.9234999999171
+      },
+      "notifyMs": {
+        "n": 3,
+        "values": [
+          11806.46120000002,
+          10287.298199999961,
+          11093.2108
+        ],
+        "median": 11093.2108,
+        "min": 10287.298199999961,
+        "max": 11806.46120000002
+      },
+      "waitRatio": {
+        "n": 3,
+        "values": [
+          0.7870974133333346,
+          0.6858198799999974,
+          0.7395473866666668
+        ],
+        "median": 0.7395473866666668,
+        "min": 0.6858198799999974,
+        "max": 0.7870974133333346
+      },
+      "mib": {
+        "n": 3,
+        "values": [
+          0.2718620300292969,
+          0.27399253845214844,
+          0.27523040771484375
+        ],
+        "median": 0.27399253845214844,
+        "min": 0.2718620300292969,
+        "max": 0.27523040771484375
+      },
+      "averageMbps": {
+        "n": 3,
+        "values": [
+          0.15203626666666667,
+          0.15322773333333334,
+          0.15392
+        ],
+        "median": 0.15322773333333334,
+        "min": 0.15203626666666667,
+        "max": 0.15392
+      },
+      "durationErrorMs": {
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "observedMs": {
+        "n": 3,
+        "values": [
+          12169.31309999997,
+          10669.21649999998,
+          11491.6473999999
+        ],
+        "median": 11491.6473999999,
+        "min": 10669.21649999998,
+        "max": 12169.31309999997
+      },
+      "providerMs": {
+        "n": 3,
+        "values": [
+          11420,
+          9860,
+          10611
+        ],
+        "median": 10611,
+        "min": 9860,
+        "max": 11420
+      },
+      "pickupMs": {
+        "n": 3,
+        "values": [
+          12592.405399999989,
+          11128.695899999933,
+          11873.404600000009
+        ],
+        "median": 11873.404600000009,
+        "min": 11128.695899999933,
+        "max": 12592.405399999989
+      },
+      "deliveries": {
+        "n": 3,
+        "values": [
+          1,
+          1,
+          1
+        ],
+        "median": 1,
+        "min": 1,
+        "max": 1
+      },
+      "bytes": {
+        "n": 3,
+        "values": [
+          285068,
+          287302,
+          288600
+        ],
+        "median": 287302,
+        "min": 285068,
+        "max": 288600
+      },
+      "firstMs": {
+        "n": 3,
+        "values": [
+          268.73810000001686,
+          300.74339999991935,
+          232.62150000000838
+        ],
+        "median": 268.73810000001686,
+        "min": 232.62150000000838,
+        "max": 300.74339999991935
+      },
+      "transferMs": {
+        "n": 3,
+        "values": [
+          422.09679999999935,
+          458.6662999999244,
+          380.7695000000531
+        ],
+        "median": 422.09679999999935,
+        "min": 380.7695000000531,
+        "max": 458.6662999999244
+      },
+      "mbps": {
+        "n": 3,
+        "values": [
+          5.402893364744777,
+          5.011085401304563,
+          6.063510864183392
+        ],
+        "median": 5.402893364744777,
+        "min": 5.011085401304563,
+        "max": 6.063510864183392
+      },
+      "repeatFirstMs": {
+        "n": 3,
+        "values": [
+          178.92850000003818,
+          174.35270000004675,
+          170.42720000003465
+        ],
+        "median": 174.35270000004675,
+        "min": 170.42720000003465,
+        "max": 178.92850000003818
+      },
+      "repeatMs": {
+        "n": 3,
+        "values": [
+          337.08150000002934,
+          331.59860000002664,
+          321.21770000003744
+        ],
+        "median": 331.59860000002664,
+        "min": 321.21770000003744,
+        "max": 337.08150000002934
+      },
+      "repeatMbps": {
+        "n": 3,
+        "values": [
+          6.765556697711982,
+          6.931319975415504,
+          7.187648750363791
+        ],
+        "median": 6.931319975415504,
+        "min": 6.765556697711982,
+        "max": 7.187648750363791
+      },
+      "spent": {
+        "n": 3,
+        "values": [
+          15,
+          15,
+          15
+        ],
+        "median": 15,
+        "min": 15,
+        "max": 15
+      },
+      "durationMs": {
+        "n": 3,
+        "values": [
+          15000,
+          15000,
+          15000
+        ],
+        "median": 15000,
+        "min": 15000,
+        "max": 15000
+      },
+      "frames": {
+        "n": 3,
+        "values": [
+          375,
+          375,
+          375
+        ],
+        "median": 375,
+        "min": 375,
+        "max": 375
+      },
+      "frameDelta": {
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "irregularGaps": {
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "staticSteps": null,
+      "backwardSteps": null,
+      "maxPositionErrorPx": null,
+      "maxSyncErrorMs": null,
+      "driftMs": null
+    },
+    "montage": {
+      "ackMs": {
+        "n": 3,
+        "values": [
+          352.9436000000005,
+          465.49560000002384,
+          328.9566000000341
+        ],
+        "median": 352.9436000000005,
+        "min": 328.9566000000341,
+        "max": 465.49560000002384
+      },
+      "notifyMs": {
+        "n": 3,
+        "values": [
+          37560.320700000004,
+          37346.16579999996,
+          36420.066100000055
+        ],
+        "median": 37346.16579999996,
+        "min": 36420.066100000055,
+        "max": 37560.320700000004
+      },
+      "waitRatio": {
+        "n": 3,
+        "values": [
+          1.25201069,
+          1.244872193333332,
+          1.214002203333335
+        ],
+        "median": 1.244872193333332,
+        "min": 1.214002203333335,
+        "max": 1.25201069
+      },
+      "mib": {
+        "n": 3,
+        "values": [
+          25.769429206848145,
+          25.77878761291504,
+          25.780890464782715
+        ],
+        "median": 25.77878761291504,
+        "min": 25.769429206848145,
+        "max": 25.780890464782715
+      },
+      "averageMbps": {
+        "n": 3,
+        "values": [
+          7.205654666666667,
+          7.208271466666667,
+          7.2088594666666665
+        ],
+        "median": 7.208271466666667,
+        "min": 7.205654666666667,
+        "max": 7.2088594666666665
+      },
+      "durationErrorMs": {
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "observedMs": {
+        "n": 3,
+        "values": [
+          37926.490900000004,
+          37722.95929999999,
+          36794.27720000001
+        ],
+        "median": 37722.95929999999,
+        "min": 36794.27720000001,
+        "max": 37926.490900000004
+      },
+      "providerMs": {
+        "n": 3,
+        "values": [
+          37113,
+          36786,
+          36022
+        ],
+        "median": 36786,
+        "min": 36022,
+        "max": 37113
+      },
+      "pickupMs": {
+        "n": 3,
+        "values": [
+          45890.551400000004,
+          46085.06700000004,
+          44403.14610000001
+        ],
+        "median": 45890.551400000004,
+        "min": 44403.14610000001,
+        "max": 46085.06700000004
+      },
+      "deliveries": {
+        "n": 3,
+        "values": [
+          1,
+          1,
+          1
+        ],
+        "median": 1,
+        "min": 1,
+        "max": 1
+      },
+      "bytes": {
+        "n": 3,
+        "values": [
+          27021205,
+          27031018,
+          27033223
+        ],
+        "median": 27031018,
+        "min": 27021205,
+        "max": 27033223
+      },
+      "firstMs": {
+        "n": 3,
+        "values": [
+          394.00999999999476,
+          389.5039000000106,
+          259.34960000007413
+        ],
+        "median": 389.5039000000106,
+        "min": 259.34960000007413,
+        "max": 394.00999999999476
+      },
+      "transferMs": {
+        "n": 3,
+        "values": [
+          7963.140599999999,
+          8361.296900000074,
+          7607.933500000043
+        ],
+        "median": 7963.140599999999,
+        "min": 7607.933500000043,
+        "max": 8361.296900000074
+      },
+      "mbps": {
+        "n": 3,
+        "values": [
+          27.14627944657916,
+          25.86299070422892,
+          28.42635046691704
+        ],
+        "median": 27.14627944657916,
+        "min": 25.86299070422892,
+        "max": 28.42635046691704
+      },
+      "repeatFirstMs": {
+        "n": 3,
+        "values": [
+          218.7306000000026,
+          199.21239999996033,
+          185.36939999996684
+        ],
+        "median": 199.21239999996033,
+        "min": 185.36939999996684,
+        "max": 218.7306000000026
+      },
+      "repeatMs": {
+        "n": 3,
+        "values": [
+          7729.0028999999995,
+          9635.852500000037,
+          7818.287099999958
+        ],
+        "median": 7818.287099999958,
+        "min": 7729.0028999999995,
+        "max": 9635.852500000037
+      },
+      "repeatMbps": {
+        "n": 3,
+        "values": [
+          27.968632279850745,
+          22.44203551268548,
+          27.6615301067674
+        ],
+        "median": 27.6615301067674,
+        "min": 22.44203551268548,
+        "max": 27.968632279850745
+      },
+      "spent": {
+        "n": 3,
+        "values": [
+          30,
+          30,
+          30
+        ],
+        "median": 30,
+        "min": 30,
+        "max": 30
+      },
+      "durationMs": {
+        "n": 3,
+        "values": [
+          30000,
+          30000,
+          30000
+        ],
+        "median": 30000,
+        "min": 30000,
+        "max": 30000
+      },
+      "frames": {
+        "n": 3,
+        "values": [
+          750,
+          750,
+          750
+        ],
+        "median": 750,
+        "min": 750,
+        "max": 750
+      },
+      "frameDelta": {
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "irregularGaps": {
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "staticSteps": null,
+      "backwardSteps": null,
+      "maxPositionErrorPx": null,
+      "maxSyncErrorMs": null,
+      "driftMs": null
+    },
+    "extended": {
+      "ackMs": {
+        "n": 3,
+        "values": [
+          414.1779000000097,
+          349.8631999999052,
+          358.9152999999933
+        ],
+        "median": 358.9152999999933,
+        "min": 349.8631999999052,
+        "max": 414.1779000000097
+      },
+      "notifyMs": {
+        "n": 3,
+        "values": [
+          72040.84509999998,
+          68227.09449999989,
+          67788.34950000001
+        ],
+        "median": 68227.09449999989,
+        "min": 67788.34950000001,
+        "max": 72040.84509999998
+      },
+      "waitRatio": {
+        "n": 3,
+        "values": [
+          1.2006807516666662,
+          1.1371182416666648,
+          1.1298058250000003
+        ],
+        "median": 1.1371182416666648,
+        "min": 1.1298058250000003,
+        "max": 1.2006807516666662
+      },
+      "mib": {
+        "n": 3,
+        "values": [
+          39.796852111816406,
+          39.796817779541016,
+          39.796372413635254
+        ],
+        "median": 39.796817779541016,
+        "min": 39.796372413635254,
+        "max": 39.796852111816406
+      },
+      "averageMbps": {
+        "n": 3,
+        "values": [
+          5.5640032,
+          5.5639984,
+          5.563936133333334
+        ],
+        "median": 5.5639984,
+        "min": 5.563936133333334,
+        "max": 5.5640032
+      },
+      "durationErrorMs": {
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "observedMs": {
+        "n": 3,
+        "values": [
+          72447.13020000001,
+          68644.02899999986,
+          68131.94170000008
+        ],
+        "median": 68644.02899999986,
+        "min": 68131.94170000008,
+        "max": 72447.13020000001
+      },
+      "providerMs": {
+        "n": 3,
+        "values": [
+          71565,
+          67813,
+          67359
+        ],
+        "median": 67813,
+        "min": 67359,
+        "max": 71565
+      },
+      "pickupMs": {
+        "n": 3,
+        "values": [
+          85087.6065,
+          81194.7749999999,
+          80074.75150000001
+        ],
+        "median": 81194.7749999999,
+        "min": 80074.75150000001,
+        "max": 85087.6065
+      },
+      "deliveries": {
+        "n": 3,
+        "values": [
+          1,
+          1,
+          1
+        ],
+        "median": 1,
+        "min": 1,
+        "max": 1
+      },
+      "bytes": {
+        "n": 3,
+        "values": [
+          41730024,
+          41729988,
+          41729521
+        ],
+        "median": 41729988,
+        "min": 41729521,
+        "max": 41730024
+      },
+      "firstMs": {
+        "n": 3,
+        "values": [
+          297.9182000000146,
+          341.9538000000175,
+          328.8800999999512
+        ],
+        "median": 328.8800999999512,
+        "min": 297.9182000000146,
+        "max": 341.9538000000175
+      },
+      "transferMs": {
+        "n": 3,
+        "values": [
+          12639.109999999986,
+          12549.642999999924,
+          11941.794099999825
+        ],
+        "median": 12549.642999999924,
+        "min": 11941.794099999825,
+        "max": 12639.109999999986
+      },
+      "mbps": {
+        "n": 3,
+        "values": [
+          26.413267389871624,
+          26.601545876643822,
+          27.95527750725537
+        ],
+        "median": 26.601545876643822,
+        "min": 26.413267389871624,
+        "max": 27.95527750725537
+      },
+      "repeatFirstMs": {
+        "n": 3,
+        "values": [
+          195.67370000004303,
+          187.589599999832,
+          182.94590000016615
+        ],
+        "median": 187.589599999832,
+        "min": 182.94590000016615,
+        "max": 195.67370000004303
+      },
+      "repeatMs": {
+        "n": 3,
+        "values": [
+          14307.354200000002,
+          12465.48359999992,
+          12161.85950000002
+        ],
+        "median": 12465.48359999992,
+        "min": 12161.85950000002,
+        "max": 14307.354200000002
+      },
+      "repeatMbps": {
+        "n": 3,
+        "values": [
+          23.33346804260986,
+          26.781143412679324,
+          27.4494346855429
+        ],
+        "median": 26.781143412679324,
+        "min": 23.33346804260986,
+        "max": 27.4494346855429
+      },
+      "spent": {
+        "n": 3,
+        "values": [
+          60,
+          60,
+          60
+        ],
+        "median": 60,
+        "min": 60,
+        "max": 60
+      },
+      "durationMs": {
+        "n": 3,
+        "values": [
+          60000,
+          60000,
+          60000
+        ],
+        "median": 60000,
+        "min": 60000,
+        "max": 60000
+      },
+      "frames": {
+        "n": 3,
+        "values": [
+          1500,
+          1500,
+          1500
+        ],
+        "median": 1500,
+        "min": 1500,
+        "max": 1500
+      },
+      "frameDelta": {
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "irregularGaps": {
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "staticSteps": null,
+      "backwardSteps": null,
+      "maxPositionErrorPx": null,
+      "maxSyncErrorMs": null,
+      "driftMs": null
+    }
+  }
+}

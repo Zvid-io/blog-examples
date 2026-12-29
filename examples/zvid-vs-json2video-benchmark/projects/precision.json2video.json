@@ -1,0 +1,81 @@
+{
+  "resolution": "custom",
+  "width": 1920,
+  "height": 1080,
+  "fps": 25,
+  "quality": "high",
+  "scenes": [
+    {
+      "duration": 7,
+      "background-color": "#16152F",
+      "elements": []
+    },
+    {
+      "duration": 7,
+      "background-color": "#12C7B6",
+      "elements": [],
+      "transition": {
+        "type": "xfade",
+        "style": "wipeleft",
+        "duration": 4
+      }
+    }
+  ],
+  "elements": [
+    {
+      "type": "image",
+      "src": "https://cdn.zvid.io/blog/zvid-vs-json2video-rendering-benchmark/ba4f0c500660/signal.png",
+      "x": 880,
+      "y": 460,
+      "width": 160,
+      "height": 160,
+      "start": 1,
+      "duration": 0.08
+    },
+    {
+      "type": "image",
+      "src": "https://cdn.zvid.io/blog/zvid-vs-json2video-rendering-benchmark/ba4f0c500660/signal.png",
+      "x": 880,
+      "y": 460,
+      "width": 160,
+      "height": 160,
+      "start": 5,
+      "duration": 0.08
+    },
+    {
+      "type": "image",
+      "src": "https://cdn.zvid.io/blog/zvid-vs-json2video-rendering-benchmark/ba4f0c500660/signal.png",
+      "x": 880,
+      "y": 460,
+      "width": 160,
+      "height": 160,
+      "start": 9,
+      "duration": 0.08
+    },
+    {
+      "type": "text",
+      "text": "SYNC   /   01",
+      "style": "001",
+      "width": 1840,
+      "height": 92,
+      "x": 40,
+      "y": 804,
+      "start": 0,
+      "duration": 10,
+      "settings": {
+        "font-family": "Arial",
+        "font-size": "46px",
+        "font-weight": "700",
+        "text-align": "center",
+        "color": "#FFFFFF"
+      }
+    },
+    {
+      "type": "audio",
+      "src": "https://cdn.zvid.io/blog/zvid-vs-json2video-rendering-benchmark/fcdb071bf765/ticks.wav",
+      "start": 0,
+      "duration": 10,
+      "volume": 1
+    }
+  ]
+}

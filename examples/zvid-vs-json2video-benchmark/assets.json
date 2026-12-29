@@ -1,0 +1,74 @@
+[
+  {
+    "file": "signal.png",
+    "url": "https://cdn.zvid.io/blog/zvid-vs-json2video-rendering-benchmark/ba4f0c500660/signal.png",
+    "bytes": 471,
+    "sha256": "ba4f0c500660471dbd85125acc3f02b057ce899f52169ce47eaf5129a20c0dfe",
+    "version": 1,
+    "media": "png, 160x160, still",
+    "rights": "Original calibration input, CC0-1.0"
+  },
+  {
+    "file": "ticks.wav",
+    "url": "https://cdn.zvid.io/blog/zvid-vs-json2video-rendering-benchmark/fcdb071bf765/ticks.wav",
+    "bytes": 960078,
+    "sha256": "fcdb071bf765c5574b054a480a6f8e930a46795f09f894908111df726e591f5a",
+    "version": 1,
+    "media": "pcm_s16le, 48000 Hz, 1 channel(s), 10.000000s",
+    "rights": "Original calibration input, CC0-1.0"
+  },
+  {
+    "file": "air.wav",
+    "url": "https://cdn.zvid.io/blog/zvid-vs-json2video-rendering-benchmark/7ddc68c47d4c/air.wav",
+    "bytes": 3840078,
+    "sha256": "7ddc68c47d4ca0a7401b44b6e9b239afc3e869281ce160e945c1711720540065",
+    "version": 1,
+    "media": "pcm_s16le, 32000 Hz, 1 channel(s), 60.000000s",
+    "rights": "Original calibration input, CC0-1.0"
+  },
+  {
+    "file": "field-1.mp4",
+    "url": "https://cdn.zvid.io/blog/zvid-vs-json2video-rendering-benchmark/916a721408ef/field-1.mp4",
+    "bytes": 16270318,
+    "sha256": "916a721408ef566b2ba3cf0d9851c79f90b6f66fb3f1dda9a3ff10fe0e51b329",
+    "version": 1,
+    "media": "h264, 1920x1080, 15.000000s, 25/1 fps",
+    "rights": "Zvid library input. Use by URL for this exercise. No separate redistribution license."
+  },
+  {
+    "file": "field-2.mp4",
+    "url": "https://cdn.zvid.io/blog/zvid-vs-json2video-rendering-benchmark/c7289e50d957/field-2.mp4",
+    "bytes": 12606394,
+    "sha256": "c7289e50d957abefc3d3083767a58422070a0ef8af4110f983865bdb377508fc",
+    "version": 1,
+    "media": "h264, 1920x1080, 15.000000s, 25/1 fps",
+    "rights": "Zvid library input. Use by URL for this exercise. No separate redistribution license."
+  },
+  {
+    "file": "field-3.mp4",
+    "url": "https://cdn.zvid.io/blog/zvid-vs-json2video-rendering-benchmark/052674009b21/field-3.mp4",
+    "bytes": 18589725,
+    "sha256": "052674009b2187ab6909eaee8fd6b7b7f9acd008a0891800f9664bc512fbb3bf",
+    "version": 1,
+    "media": "h264, 1920x1080, 15.000000s, 25/1 fps",
+    "rights": "Zvid library input. Use by URL for this exercise. No separate redistribution license."
+  },
+  {
+    "file": "field-4.mp4",
+    "url": "https://cdn.zvid.io/blog/zvid-vs-json2video-rendering-benchmark/9d8436a4c953/field-4.mp4",
+    "bytes": 13355725,
+    "sha256": "9d8436a4c95342bab88a43c9313d9e76a19a15ef2190b6aae8a2f1bc14c4da7c",
+    "version": 1,
+    "media": "h264, 1920x1080, 15.000000s, 25/1 fps",
+    "rights": "Zvid library input. Use by URL for this exercise. No separate redistribution license."
+  },
+  {
+    "file": "studio-headphones-1280.jpg",
+    "url": "https://cdn.zvid.io/blog/image-rendering-api/2dfd81be8549/studio-headphones-1280.jpg",
+    "bytes": 70867,
+    "sha256": "2dfd81be85496c35e56cbe2a48d1c815d0c90c446d2d5fbb47b09285dfd8d92e",
+    "version": 1,
+    "media": "mjpeg, 1280x1918, 0.040000s",
+    "rights": "Zvid library input. Use by URL for this exercise. No separate redistribution license."
+  }
+]
